@@ -1,0 +1,4243 @@
+{
+ "schema_version": 1,
+ "generated_at": "2026-12-25T17:25:50Z",
+ "count": 200,
+ "squawks": [
+  {
+   "id": "67319e27a595",
+   "ts": "2026-12-25T17:25:05Z",
+   "headline": "Kuwait says armed groups and militias in Iraq were behind Thursday's drone attacks on the country, Reuters reports",
+   "detail": "Kuwait's foreign ministry said on Friday that the drones used in Thursday's attacks on the country were launched from Iraqi territory by armed groups and militias, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "401390652375464d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5j4hi5b2r2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5j4hi5b2r2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "82dbc34d5ac4",
+   "created_at": "2026-12-25T17:25:50Z"
+  },
+  {
+   "id": "2204ccf8b84e",
+   "ts": "2026-12-25T13:45:09Z",
+   "headline": "Russia's government says newly installed refinery units will help improve domestic fuel supply, Reuters reports",
+   "detail": "The Russian government said new production units have been installed at some of the country's oil refineries and will help fuel supply, Reuters reports. The statement followed a meeting on Friday chaired by Deputy Prime Minister Alexander Novak.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "d18095285d4c508e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5iq66upth2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5iq66upth2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "490499b4f618",
+   "created_at": "2026-12-25T13:45:54Z"
+  },
+  {
+   "id": "ca46f658755e",
+   "ts": "2026-12-25T11:30:17Z",
+   "headline": "China's central bank monetary policy committee pledges ample liquidity and stable financial markets, Reuters reports",
+   "detail": "The People's Bank of China's monetary policy committee said in an official statement on Friday that it would keep liquidity ample and safeguard financial market stability, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "dd968e70a9e1e2dd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5iimzjupq2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5iimzjupq2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1f7e43087631",
+   "created_at": "2026-12-25T11:31:13Z"
+  },
+  {
+   "id": "abe2cba7b2c8",
+   "ts": "2026-12-25T11:10:07Z",
+   "headline": "Finnish President Stubb says object downed over Finland is thought to be a Russian cruise missile, Reuters reports",
+   "detail": "President Alexander Stubb said on Friday that the unmanned object brought down in Finland's airspace on Wednesday is believed to be an air-launched Russian cruise missile, according to Reuters.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b76671c7294eb689"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ihixuaj72p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ihixuaj72p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "cd49610102e1",
+   "created_at": "2026-12-25T11:11:00Z"
+  },
+  {
+   "id": "7cd5901331e8",
+   "ts": "2026-12-25T05:57:02Z",
+   "headline": "Energy importers' fuel bill rises by $680bn in 2026, FT reports",
+   "detail": "The FT reports that energy-importing countries paid an extra $680bn for fuel in 2026. It attributes the higher costs to the Iran war and Ukrainian attacks on Russian oil infrastructure.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "1bd34cf8c4df36bd"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5hvz5lamw23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5hvz5lamw23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6327f19e54a2",
+   "created_at": "2026-12-25T06:01:25Z"
+  },
+  {
+   "id": "dcaf9dc6b0e2",
+   "ts": "2026-12-25T04:40:09Z",
+   "headline": "China's finance ministry says it will raise government spending in 2027 to support growth, Reuters reports",
+   "detail": "The ministry set out the plan in a statement following a two-day fiscal work conference, Reuters reports. No spending figure was given in the report.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "573e08e5ff096eb2"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5hrpnx7sz24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5hrpnx7sz24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6327f19e54a2",
+   "created_at": "2026-12-25T06:01:25Z"
+  },
+  {
+   "id": "f1d2a9212ab5",
+   "ts": "2026-12-25T00:30:29Z",
+   "headline": "Japan's cabinet signs off record $937bn budget for next fiscal year, Reuters reports",
+   "detail": "Prime Minister Sanae Takaichi's cabinet approved the budget on Friday. Reuters reports that the size of the spending plan has renewed doubts about Japan's long-term fiscal sustainability.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "5d733dfdd457e5e7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5hdra5imo2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5hdra5imo2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6327f19e54a2",
+   "created_at": "2026-12-25T06:01:25Z"
+  },
+  {
+   "id": "a158cb79f788",
+   "ts": "2026-12-24T23:50:10Z",
+   "headline": "Tokyo core inflation picks up in December, holding above BoJ's 2% target for a fourth month, Reuters reports",
+   "detail": "Data published on Friday showed annual core inflation in Japan's capital accelerating in December. The measure has now been above the Bank of Japan's 2% target for four consecutive months, Reuters reports.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "27c0124210813529"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5hbj4svy62a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5hbj4svy62a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6327f19e54a2",
+   "created_at": "2026-12-25T06:01:25Z"
+  },
+  {
+   "id": "c2e5fff75652",
+   "ts": "2026-12-24T18:08:38Z",
+   "headline": "Fed's preferred inflation measure reached a three-year high in November, Semafor reports",
+   "detail": "Semafor reports that the US inflation gauge favoured by the Federal Reserve rose in November to its highest in three years. It says the reading has strengthened expectations of a Fed rate rise at the January meeting.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "0c778586b737283d"
+   ],
+   "sources": [
+    {
+     "author": "semafor.com",
+     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n5goggcrkd2h",
+     "url": "https://bsky.app/profile/semafor.com/post/3n5goggcrkd2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "cd770e5092f5",
+   "created_at": "2026-12-24T18:10:56Z"
+  },
+  {
+   "id": "07f548c90f12",
+   "ts": "2026-12-24T18:05:08Z",
+   "headline": "Trump says he will soon sign US chip export controls on China into law, NBC News reports",
+   "detail": "US President Donald Trump told NBC News on Thursday that he would approve legislation overhauling US export controls and restricting Chinese access to sensitive American chip technology, Reuters reports. The overhaul was prompted by a scandal at AI chipmaker Nvidia.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "779d7e0232c4e205"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5goa5t5na24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5goa5t5na24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7f8bd5c63c1d",
+   "created_at": "2026-12-24T18:06:15Z"
+  },
+  {
+   "id": "2ef725cb276b",
+   "ts": "2026-12-24T16:40:12Z",
+   "headline": "US dollar falls broadly in thin pre-Christmas trade; Canadian dollar hits two-week high as budget deficit improves",
+   "detail": "Reuters reports the Canadian dollar reached a two-week high against the US dollar on Thursday as the US currency declined broadly in thin trading before the Christmas Day holiday. Data also showed an improvement in Canada's budget deficit.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "efebd90718fad409"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5gjibobur2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5gjibobur2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4bb165df3121",
+   "created_at": "2026-12-24T16:40:59Z"
+  },
+  {
+   "id": "1644cf56f9af",
+   "ts": "2026-12-24T11:51:40Z",
+   "headline": "Russia-Ukraine Christmas truce takes effect with fighting reduced, but each side alleges breaches, FT reports",
+   "detail": "The Financial Times reports that the holiday ceasefire brokered by US President Donald Trump has started and that hostilities have slowed. Both Russia and Ukraine report violations.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "d18117fcd61ce9fe"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5fzeedjtf2d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5fzeedjtf2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0dde90584cc9",
+   "created_at": "2026-12-24T11:55:50Z"
+  },
+  {
+   "id": "6139f9638079",
+   "ts": "2026-12-24T11:35:06Z",
+   "headline": "ECB's Stournaras says a pause in rate rises is very likely at the next meeting, Reuters reports",
+   "detail": "ECB policymaker Yannis Stournaras told Reuters on Thursday that the central bank will very probably hold off raising rates at its next meeting. He said he sees no need for a stronger response to the continuing rise in inflation.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "1dde552897a30dd2"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fygpxrpq2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fygpxrpq2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "806e677151f6",
+   "created_at": "2026-12-24T11:36:05Z"
+  },
+  {
+   "id": "05718b758ce1",
+   "ts": "2026-12-24T10:50:11Z",
+   "headline": "Bank of Greece's Stournaras says further debt reduction and stronger productivity are needed to win back A rating",
+   "detail": "Bank of Greece Governor Yannis Stournaras made the remarks to Reuters on Thursday, also citing competitiveness as a condition for Greece's return to an A credit rating.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "e3a21a9a79b25800"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fvwfswnv2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fvwfswnv2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2f40cfc91f49",
+   "created_at": "2026-12-24T10:50:57Z"
+  },
+  {
+   "id": "c8b31d14a436",
+   "ts": "2026-12-24T10:05:06Z",
+   "headline": "Japan's government sets out about $235bn of spending over five years under PM Takaichi's growth strategy, Reuters reports",
+   "detail": "Reuters reports the spending would run for five years from April 2027. It forms part of a $1 trillion investment drive combining public and private money.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "90917b4b3825cc6e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ftfscfvv2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ftfscfvv2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e89bbf7f72ef",
+   "created_at": "2026-12-24T10:05:48Z"
+  },
+  {
+   "id": "c9ed09de7cd8",
+   "ts": "2026-12-24T07:30:18Z",
+   "headline": "BoJ's Ueda says global AI demand is pushing up Japanese inflation and will help determine pace of rate rises, Reuters reports",
+   "detail": "Bank of Japan Governor Kazuo Ueda said on Thursday that strong worldwide demand for artificial intelligence is adding to domestic inflation. He said the effects of AI will be among the main factors deciding the timing and pace of rate increases, Reuters reports.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "6cabcf98ee7584fb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fkqyt7rk2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fkqyt7rk2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "53910901bbb0",
+   "created_at": "2026-12-24T07:31:08Z"
+  },
+  {
+   "id": "78114151b9a1",
+   "ts": "2026-12-24T06:45:08Z",
+   "headline": "China's currency jumps and stocks gain on Christmas Eve after US-China trade truce extension, Reuters reports",
+   "detail": "Reuters reports that equities rose and the Chinese currency strengthened sharply on 24 December following the extension of the trade truce between Washington and Beijing. The dollar remained on course for its largest yearly gain in four years, supported by persistent US inflation and bets on rate rises.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "06f0deb40b0b55a3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fiaaaufv2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fiaaaufv2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0fea46d5a9ae",
+   "created_at": "2026-12-24T06:45:58Z"
+  },
+  {
+   "id": "438d30682040",
+   "ts": "2026-12-24T06:15:08Z",
+   "headline": "Saudi-led coalition says it shot down Houthi ballistic missile aimed at kingdom's oil-rich east, Reuters reports",
+   "detail": "The coalition announced the interception on Thursday, while the Iran-aligned Houthis claimed several attacks on Saudi Arabia. Reuters reports no sign of the cross-border hostilities easing.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "842cd840417efcd6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fgklwftc2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fgklwftc2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "84a8436b94fc",
+   "created_at": "2026-12-24T06:16:02Z"
+  },
+  {
+   "id": "a35d369f176c",
+   "ts": "2026-12-24T06:10:07Z",
+   "headline": "China accuses US of breaching WTO obligations through trade remedies and export controls, Reuters reports",
+   "detail": "In an annual compliance report issued on Thursday, China said the US had misused trade remedies and export control measures this year. The report said this was holding back the global economic recovery.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "d07c2c349f56c3d1"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fgbmabhl2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fgbmabhl2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7c61bdd54c90",
+   "created_at": "2026-12-24T06:11:05Z"
+  },
+  {
+   "id": "15b9f14955a6",
+   "ts": "2026-12-24T05:32:44Z",
+   "headline": "US sees $45bn opportunity from EU ban on Russian LNG, FT reports",
+   "detail": "The US ambassador to Belgium, Bill White, tells the FT that the ban leaves a very large supply gap which the US intends to fill.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "264855443bdb61a7"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5fe6sapnz2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5fe6sapnz2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a5a0f7358711",
+   "created_at": "2026-12-24T06:05:47Z"
+  },
+  {
+   "id": "788905ec51a6",
+   "ts": "2026-12-24T04:20:10Z",
+   "headline": "Dollar on course for biggest annual gain in four years as sticky US inflation fuels rate rise bets; bonds hold losses",
+   "detail": "Reuters reports that bonds remained under pressure on Christmas Eve as markets bet on US interest rate rises in response to persistent inflation. Stocks edged higher, supported by the extension of the US-China trade truce.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "cc594e3c0b73b123"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5fa4yvl522l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5fa4yvl522l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a5a0f7358711",
+   "created_at": "2026-12-24T06:05:47Z"
+  },
+  {
+   "id": "b0315d6b59cd",
+   "ts": "2026-12-24T04:10:08Z",
+   "headline": "Oil extends its decline on Thursday after Trump rules out immediate military action against Iran",
+   "detail": "Reuters reports that crude prices fell further on Thursday as the US president's comments eased concerns about more disruption to Middle East oil supplies.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "789fdb6a57131179"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5f7l2xo7u2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5f7l2xo7u2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a5a0f7358711",
+   "created_at": "2026-12-24T06:05:47Z"
+  },
+  {
+   "id": "dd6976e553c1",
+   "ts": "2026-12-24T03:40:13Z",
+   "headline": "Japan's service-sector inflation gauge stays elevated in November as freight and labour costs rise, Reuters reports",
+   "detail": "Data published on Thursday show a key measure of Japanese services inflation remained elevated in November, with firms still facing higher freight and labour costs. Reuters reports that the figures keep pressure on the Bank of Japan to continue raising interest rates.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "dcf59ddac1d21526"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5f5vkvlra2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5f5vkvlra2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4c86e7ec5582",
+   "created_at": "2026-12-24T06:01:20Z"
+  },
+  {
+   "id": "6a4df982441f",
+   "ts": "2026-12-24T01:50:10Z",
+   "headline": "Libya restarts Al-Hamada-Az Zawiya oil pipeline after October shutdown by armed group, state oil firm says",
+   "detail": "National Oil Corporation chairman Massoud Suleman said on Wednesday that the pipeline had reopened and operations had resumed. Crude flows had been halted since an armed group closed a valve on the line in October.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "8ff39ec61661a162"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5exqscr2u2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5exqscr2u2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4c86e7ec5582",
+   "created_at": "2026-12-24T06:01:20Z"
+  },
+  {
+   "id": "84eac8036c1b",
+   "ts": "2026-12-23T23:35:05Z",
+   "headline": "US motorists face highest December fuel prices in more than 25 years, Reuters analysis shows",
+   "detail": "Reuters attributes the prices to continued fuel market disruption from the Iran war and attacks on Russian refineries. The analysis was published on Wednesday.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "7f31d7a507a4292c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5eq7aklef2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5eq7aklef2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4c86e7ec5582",
+   "created_at": "2026-12-24T06:01:20Z"
+  },
+  {
+   "id": "bdc217c15462",
+   "ts": "2026-12-23T22:14:29Z",
+   "headline": "Trump signs nearly $1.4 trillion US farm bill, permitting ethanol-blended gasoline sales all year, Reuters reports",
+   "detail": "Reuters reports that President Trump signed the five-year farm bill on Wednesday, the first since 2018. The package updates subsidies, increases farm loan limits, permits year-round sales of ethanol-blended gasoline and delays moving some food stamp costs to states.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "6e1555f4be13268a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5elp46jw22t",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5elp46jw22t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9af0ee7bdc5d",
+   "created_at": "2026-12-23T22:16:00Z"
+  },
+  {
+   "id": "3fa1fde34319",
+   "ts": "2026-12-23T21:35:09Z",
+   "headline": "Bank of Canada summary shows policymakers clearly agreed on December rate rise to curb inflation risk, Reuters reports",
+   "detail": "A summary of deliberations published by the Bank of Canada on Wednesday shows a clear consensus for this month's interest rate increase. Policymakers judged that it would lower the risk of higher energy prices feeding into the wider economy, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "903c155c4f21fde7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ejirq3gh2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ejirq3gh2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "11d5b86af15c",
+   "created_at": "2026-12-23T21:36:02Z"
+  },
+  {
+   "id": "ca7d05a5f7ea",
+   "ts": "2026-12-23T21:25:05Z",
+   "headline": "Canadian dollar slips as monthly GDP data add to signs of slowdown and back bets on Bank of Canada pause",
+   "detail": "The Canadian dollar edged lower against the US dollar on Wednesday after monthly GDP figures gave further evidence of a slowing domestic economy, Reuters reports. The data supported expectations that the Bank of Canada will pause its interest rate rises.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "2a1a1146635fa517"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5eiws6fkd2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5eiws6fkd2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f0a0ad16396c",
+   "created_at": "2026-12-23T21:26:11Z"
+  },
+  {
+   "id": "b33321a5eb2a",
+   "ts": "2026-12-23T21:22:00Z",
+   "headline": "Bessent says US-China Busan Agreement will now expire in July under trade truce extension",
+   "detail": "US Treasury secretary Scott Bessent says Washington and Beijing have agreed to push back the expiry of the Busan Agreement to July, the FT reports. The extension to the trade truce runs for six months.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "9642859b319115db"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5eirbqosc2l",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5eirbqosc2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f0a0ad16396c",
+   "created_at": "2026-12-23T21:26:11Z"
+  },
+  {
+   "id": "aeb02d028f93",
+   "ts": "2026-12-23T21:13:01Z",
+   "headline": "US and China agree six-month extension of trade truce after Trump-Xi meeting, FT reports",
+   "detail": "The Financial Times reports that Washington and Beijing will prolong their trade truce by six months. The agreement follows a meeting between Donald Trump and Xi Jinping.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "e61f65369fc4ba2c"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5eibbb3dc2d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5eibbb3dc2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6e5913e39326",
+   "created_at": "2026-12-23T21:16:02Z"
+  },
+  {
+   "id": "7a9ec3889014",
+   "ts": "2026-12-23T18:08:58Z",
+   "headline": "US new home sales drop to their lowest in four years as high mortgage rates weigh on demand, FT reports",
+   "detail": "The Financial Times reports that sales of new homes in the US have fallen to a four-year low. It links the decline to the effect of high mortgage rates on the housing market.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "48940decd8c9c36c"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5e5y4iooi2z",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5e5y4iooi2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ecc12a881131",
+   "created_at": "2026-12-23T18:10:58Z"
+  },
+  {
+   "id": "5007d22f5950",
+   "ts": "2026-12-23T17:50:13Z",
+   "headline": "Drones hit three oil tankers near Iraq's Basra port as shipping attacks in Iraqi waters escalate, Reuters reports",
+   "detail": "Security and port sources and Iraq's state security information service say the three tankers were struck in Iraqi territorial waters on Wednesday. Reuters describes it as an escalation of attacks on shipping in Iraqi waters since the US-Israeli war on Iran began at the start of the year.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "5ea4a042004ff79b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5e4wknz372h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5e4wknz372h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4a075c6bee54",
+   "created_at": "2026-12-23T17:51:00Z"
+  },
+  {
+   "id": "5b7fe59b75cb",
+   "ts": "2026-12-23T17:45:10Z",
+   "headline": "US core capital goods orders post surprise drop in November while shipments are flat, Reuters reports",
+   "detail": "Reuters reports an unexpected November decline in new orders for key US-made capital goods, with shipments unchanged. It says the figures point to slower business equipment spending in the fourth quarter.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "4308545fbddf21e7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5e4njt6cu2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5e4njt6cu2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "94eda76fb89f",
+   "created_at": "2026-12-23T17:46:00Z"
+  },
+  {
+   "id": "5de873617100",
+   "ts": "2026-12-23T17:40:15Z",
+   "headline": "US third-quarter GDP growth is confirmed at 4.3%, with signs of slower momentum towards year-end, Reuters reports",
+   "detail": "US government data published on Wednesday left the third-quarter growth estimate unchanged at 4.3%, a sharp acceleration in the quarter. Reuters reports that momentum appears to have eased as the year ends.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "2f225828e2a96481"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5e4erd4wk2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5e4erd4wk2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c995f3e80312",
+   "created_at": "2026-12-23T17:40:56Z"
+  },
+  {
+   "id": "25a59acdd70d",
+   "ts": "2026-12-23T16:45:12Z",
+   "headline": "Traders bet on two more Fed rate rises in early 2027 after November US inflation data, Reuters reports",
+   "detail": "Reuters reports that traders on Wednesday were betting the Federal Reserve would follow this month's rate increase with two more in the first months of 2027. The bets came after US government data showed inflation remained elevated in November.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "f80389acb7b7062d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dzccdyq42o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dzccdyq42o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5dbef5c287d7",
+   "created_at": "2026-12-23T16:46:13Z"
+  },
+  {
+   "id": "ff58184b1ced",
+   "ts": "2026-12-23T16:40:11Z",
+   "headline": "US weekly jobless claims hold at historically low levels, but cyberattacks on state systems cloud the data",
+   "detail": "New claims for US unemployment benefits were unchanged last week, Reuters reports. Cyberattacks on several states' unemployment insurance systems made the figures harder to interpret.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "f7b70ffb31d822a8"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dyze23472l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dyze23472l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38f641df623c",
+   "created_at": "2026-12-23T16:41:02Z"
+  },
+  {
+   "id": "7e2b2be1cdef",
+   "ts": "2026-12-23T16:35:06Z",
+   "headline": "Russia's 2026 oil and gas revenue is on course for its lowest since 2020 despite higher crude prices, Reuters reports",
+   "detail": "Reuters reports that Russian oil and gas revenue is set to drop 6% this year, even though the Iran war has driven up global oil prices. It attributes the fall to large tax rebates for fuel producers and lower oil output after attacks on refineries.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "763a66ffeb4ab78d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dyqazshr2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dyqazshr2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "78ac0a4a7f3d",
+   "created_at": "2026-12-23T16:35:53Z"
+  },
+  {
+   "id": "82e3c9d743c8",
+   "ts": "2026-12-23T15:50:14Z",
+   "headline": "US monthly inflation eases in November in line with forecasts as energy costs fall, but underlying pressures persist",
+   "detail": "Reuters reports that the monthly US inflation rate slowed in November on lower energy costs, matching expectations, while underlying price pressures continued. Financial markets still expect the Federal Reserve to raise interest rates again in January, according to the report.",
+   "category": "global_rates",
+   "importance": 3,
+   "source_event_ids": [
+    "673048012c178235"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dw7zotea2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dw7zotea2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c18bff52218c",
+   "created_at": "2026-12-23T15:51:05Z"
+  },
+  {
+   "id": "03db9287cf38",
+   "ts": "2026-12-23T15:07:01Z",
+   "headline": "Two-day Russia-Ukraine Christmas truce backed by Trump is due to start on Christmas Eve as Russian strikes continue, FT reports",
+   "detail": "The FT reports that heavy Russian strikes hit Ukraine shortly before the two-day ceasefire was due to begin on Christmas Eve. Local authorities put the death toll at 16 or more.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b9eccf6777231c16"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5dtsrqn4j2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5dtsrqn4j2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "47772c26336a",
+   "created_at": "2026-12-23T15:11:08Z"
+  },
+  {
+   "id": "ea7792ef7ad5",
+   "ts": "2026-12-23T14:16:13Z",
+   "headline": "UK names ambassador to Spain Alex Ellis to head its reset of relations with the EU, FT reports",
+   "detail": "The UK government has chosen Alex Ellis, its current ambassador to Spain, to lead work on resetting ties with the EU, the Financial Times reports. He is to oversee a year of discussions with Brussels to generate ideas.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b144a46082a48b77"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5dqxw5o7s23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5dqxw5o7s23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "eba08c69b842",
+   "created_at": "2026-12-23T14:21:16Z"
+  },
+  {
+   "id": "550cd957dd26",
+   "ts": "2026-12-23T13:45:11Z",
+   "headline": "Sterling trades close to its weakest against the dollar in over 20 months before US inflation release",
+   "detail": "Reuters reports the pound was little changed near multi-month lows against the dollar on Wednesday, amid broad strength in the US currency ahead of US inflation data.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "c244dcd5a12377f4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dpafv3su2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dpafv3su2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "c3ce31042298",
+   "created_at": "2026-12-23T13:46:01Z"
+  },
+  {
+   "id": "39e6c5b64974",
+   "ts": "2026-12-23T11:15:01Z",
+   "headline": "Plaid Cymru and Labour strike Welsh Budget deal that includes £5m more for homelessness prevention",
+   "detail": "Inside Housing reports that the agreement between the two parties adds £5m for homelessness prevention. Welsh sector bodies say the sum is not enough to address pressure on services.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "71c0f3ee8f18609c"
+   ],
+   "sources": [
+    {
+     "author": "insidehousing.bsky.social",
+     "uri": "at://did:plc:4crnjat2gafdo4ezfzxgd3gg/app.bsky.feed.post/3n5dgtviuha2z",
+     "url": "https://bsky.app/profile/insidehousing.bsky.social/post/3n5dgtviuha2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4d18da9e9aa5",
+   "created_at": "2026-12-23T11:15:55Z"
+  },
+  {
+   "id": "c1db5be3c77b",
+   "ts": "2026-12-23T10:15:11Z",
+   "headline": "China considers wider rare earth export restrictions in response to US chip bill, Reuters sources say",
+   "detail": "Reuters, citing two people familiar with the matter, reports that Beijing is looking at broad new limits on rare earth exports, with an outright ban among the options. The move would be retaliation for US legislation targeting China's access to advanced AI chips and chipmaking equipment.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "0d5914cf8ca4b19e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ddivnsrj2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ddivnsrj2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "329325ff1c51",
+   "created_at": "2026-12-23T10:16:13Z"
+  },
+  {
+   "id": "91dbfc46df5b",
+   "ts": "2026-12-23T09:45:08Z",
+   "headline": "Bank of Thailand leaves key rate unchanged for a fifth meeting in a row, says it could move next year",
+   "detail": "Thailand's central bank kept its policy rate on hold on Wednesday, in line with expectations, Reuters reports. It said rates could change next year depending on how the economy develops.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "e5d6eeaeb5dcea5c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5dbt66wi22o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5dbt66wi22o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "48e4e567a10a",
+   "created_at": "2026-12-23T09:45:59Z"
+  },
+  {
+   "id": "65cfd395083f",
+   "ts": "2026-12-23T09:00:23Z",
+   "headline": "Japan's government lifts its fiscal 2027 growth forecast, citing food sales tax cut and investment drive",
+   "detail": "Japan's government upgraded its economic growth projection for fiscal 2027 on Wednesday, Reuters reports. It expects a cut to the sales tax on food to support real wages and state investment measures to encourage company capital spending.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "34b75cdec0252e60"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5d7d5qqpr2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5d7d5qqpr2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b4aa864505a3",
+   "created_at": "2026-12-23T09:01:23Z"
+  },
+  {
+   "id": "6bac1221de07",
+   "ts": "2026-12-23T08:25:07Z",
+   "headline": "Japan plans record 151.7 trillion yen budget for next fiscal year while limiting new borrowing, PM Takaichi says",
+   "detail": "Prime Minister Sanae Takaichi said on Wednesday that the government will compile a 151.7 trillion yen ($938.4 billion) budget for the next fiscal year, Reuters reports. She said strong tax revenue will allow new borrowing to be contained.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b531634bc850435c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5d5e3g4ve2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5d5e3g4ve2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ff22a2b0c7e4",
+   "created_at": "2026-12-23T08:25:49Z"
+  },
+  {
+   "id": "754554f6ce66",
+   "ts": "2026-12-23T07:40:07Z",
+   "headline": "IEA chief Birol says US-Iran war has reshaped energy markets, with countries putting supply security ahead of cost",
+   "detail": "International Energy Agency head Fatih Birol told the Financial Times that the war's shock to oil and gas supplies is leading more countries to favour secure supplies even when they cost more, Reuters reports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "d5fb0a311018a99e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5d2tmyymp2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5d2tmyymp2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "739a3e345308",
+   "created_at": "2026-12-23T07:40:58Z"
+  },
+  {
+   "id": "00cb2762f633",
+   "ts": "2026-12-23T05:30:17Z",
+   "headline": "Oil slips from near three-week highs after Trump says US has no plans to attack Iran, Reuters reports",
+   "detail": "Reuters reports a slight fall in oil prices on Wednesday after US President Donald Trump said there were no plans to attack Iran. Prices had surged to near three-week highs a day earlier following violence in the Middle East.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "10a9b11738b654a5"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ctlhk2jw2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ctlhk2jw2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3097b45fac41",
+   "created_at": "2026-12-23T06:05:50Z"
+  },
+  {
+   "id": "6888ee8ad301",
+   "ts": "2026-12-23T04:23:11Z",
+   "headline": "China's holdings of US Treasuries drop to their lowest since 2008, FT reports",
+   "detail": "The FT reports the fall in China's Treasury holdings alongside renewed buying of US stocks by Chinese investors.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "fae19d6e4dc6e4df"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5cptht52n2c",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5cptht52n2c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
+  {
+   "id": "d48273559cae",
+   "ts": "2026-12-23T03:50:12Z",
+   "headline": "House price gap between southern England and rest of Britain is smallest since 2011, Zoopla says",
+   "detail": "Property website Zoopla published the finding on Wednesday, Reuters reports.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "6d04fe4fdfb92feb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cnyifcry23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cnyifcry23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
+  {
+   "id": "5ae15c0627f5",
+   "ts": "2026-12-23T03:40:11Z",
+   "headline": "UK business confidence rises in December as fewer firms plan price increases, survey shows",
+   "detail": "A survey published on Wednesday showed British companies more optimistic about the economy in 2027, Reuters reports. The share of firms planning to raise prices fell.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "63a53e173c2ae54b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cnglo5ci2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cnglo5ci2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
+  {
+   "id": "4f4f77312b26",
+   "ts": "2026-12-23T03:30:22Z",
+   "headline": "BoJ October minutes show agreement on further rate rises, with some members seeking a swift move to neutral",
+   "detail": "Minutes of the Bank of Japan's October meeting showed policymakers agreed that interest rates need to keep rising, Reuters reports. They also showed a focus on inflation risks stemming from the weak yen.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "f3b814c60085c238"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cmv22dej2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cmv22dej2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
+  {
+   "id": "06f1dfcbbd56",
+   "ts": "2026-12-23T00:35:09Z",
+   "headline": "Trump declines to say whether he will sign AI chip export control bill; Asian stocks slip",
+   "detail": "Asked on Tuesday about the bill tightening controls on advanced AI chip exports, the US President did not commit to signing it, Reuters reports. Asian stocks slipped on Wednesday on the prospect of the new restrictions.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "6844b8e3440f43af",
+    "8e4ef48d0d3a4cad"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cd3ps5k42f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cd3ps5k42f"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5cszdfyzy2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5cszdfyzy2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "09e155cc17c3",
+   "created_at": "2026-12-23T06:01:32Z"
+  },
+  {
+   "id": "281a59f5f434",
+   "ts": "2026-12-22T22:45:36Z",
+   "headline": "Iran holds US responsible for drone strike in Iraq that killed three Iranians, FT reports",
+   "detail": "The Iranian government attributes the drone strike in Iraq, in which three Iranians died, to the United States, according to the FT. The newspaper reports rising tensions in the Middle East.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "e6e8603f6a6424e8"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5c4xtqgb32c",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5c4xtqgb32c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2fcb5adf5945",
+   "created_at": "2026-12-22T22:46:01Z"
+  },
+  {
+   "id": "cf827bab0feb",
+   "ts": "2026-12-22T20:40:13Z",
+   "headline": "Oil prices rise on Middle East attacks, lifting Canadian dollar to 11-day high against the US dollar, Reuters reports",
+   "detail": "Reuters reports that oil rose on Tuesday following attacks in the Middle East, with the Canadian dollar at its strongest in 11 days against the US dollar. The move comes ahead of Canadian GDP data that could shape expectations for further Bank of Canada rate rises.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "43ff92e6fdf9e2b4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bvxndoax24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bvxndoax24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "65a774b8454e",
+   "created_at": "2026-12-22T20:40:55Z"
+  },
+  {
+   "id": "0a66a43e5728",
+   "ts": "2026-12-22T20:05:06Z",
+   "headline": "Czech PM Babis asks European Commission to postpone first permit auctions under EU's new carbon market",
+   "detail": "Prime Minister Andrej Babis said on Tuesday that the Czech Republic has requested a delay to the first sales of emissions allowances covering buildings and road transport, Reuters reports. The auctions are due to start in January.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "141b7ef0945710f5"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5btyu5sx62q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5btyu5sx62q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a0a97fddc56c",
+   "created_at": "2026-12-22T20:05:49Z"
+  },
+  {
+   "id": "f0b64953c523",
+   "ts": "2026-12-22T09:47:51Z",
+   "headline": "UK inheritance tax receipts reach a record £6.3bn in the eight months to November, HMRC figures show",
+   "detail": "HMRC data show inheritance tax receipts up 8.6% from £5.8bn in the same period a year earlier. City AM reports that tax thresholds remain frozen and that HMRC predicts a further rise.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "188014c435500ed4"
+   ],
+   "sources": [
+    {
+     "author": "cityam.com.web.brid.gy",
+     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n5bqorludr42",
+     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n5bqorludr42"
+    }
+   ],
+   "model": "opus",
+   "run_id": "83784191371f",
+   "created_at": "2026-12-22T19:11:18Z"
+  },
+  {
+   "id": "052f7c16378b",
+   "ts": "2026-12-22T18:35:05Z",
+   "headline": "US consumer confidence drops in December on renewed job market concerns and living costs, Reuters reports",
+   "detail": "Reuters reports that US consumer confidence declined in December, giving back part of November's gain. Renewed concern about the labour market and continued frustration over high living costs weighed on sentiment.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "70ada5453efb2bd6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5boxvcnct2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5boxvcnct2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d39bbc1a82a8",
+   "created_at": "2026-12-22T18:35:53Z"
+  },
+  {
+   "id": "5d5eff37b2e2",
+   "ts": "2026-12-22T18:15:17Z",
+   "headline": "Oil supertanker rates level off at historically high levels after October record as Hormuz ship attacks persist, Reuters reports",
+   "detail": "Reuters reports that the cost of moving crude on the largest tankers has steadied after record peaks in October. It says rates are likely to stay above pre-war levels in 2027, with attacks on ships continuing around the Strait of Hormuz.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "48b5fb2124c496f4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bnui2bxw2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bnui2bxw2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1c313d84d0c6",
+   "created_at": "2026-12-22T18:15:55Z"
+  },
+  {
+   "id": "39abdadd3128",
+   "ts": "2026-12-22T17:27:54Z",
+   "headline": "UK government's 10-Year Plan drops future carbon capture and storage funding, Institute for Government says",
+   "detail": "The Institute for Government says the UK government has decided to scrap future funding for Carbon Capture and Storage. The think-tank set this out in a comment piece on the 10-Year Plan published on Tuesday.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "0cb97c07a22111c6"
+   ],
+   "sources": [
+    {
+     "author": "instituteforgovernment.org.uk",
+     "uri": "at://did:plc:d656x5rt365ylfpbzpwgpl4i/app.bsky.feed.post/3n5bl7pzbhc2o",
+     "url": "https://bsky.app/profile/instituteforgovernment.org.uk/post/3n5bl7pzbhc2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "41d5bc613d19",
+   "created_at": "2026-12-22T17:31:19Z"
+  },
+  {
+   "id": "32637b2586c4",
+   "ts": "2026-12-22T16:49:02Z",
+   "headline": "French bond spread over Germany stands at twice its level at the start of 2026, FT reports",
+   "detail": "The FT reports that the gap between French and German government bond yields is still double where it began the year. Asset manager Pimco tells the paper that France's problems have not been resolved.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "ba0984d5efa11c99"
+   ],
+   "sources": [
+    {
+     "author": "iankmsmith.ft.com",
+     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n5bj2a3sjs2a",
+     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n5bj2a3sjs2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "304321c2d515",
+   "created_at": "2026-12-22T16:50:59Z"
+  },
+  {
+   "id": "8abd1b282929",
+   "ts": "2026-12-22T16:15:14Z",
+   "headline": "European Commission clears Czech state aid for two new reactors at Dukovany nuclear plant",
+   "detail": "The European Commission said on Tuesday it has cleared Czech state support for building and running two additional nuclear units at the Dukovany site, Reuters reports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "93d4c1c3f9248eea"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bh5shxbb2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bh5shxbb2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5811757e8425",
+   "created_at": "2026-12-22T16:16:02Z"
+  },
+  {
+   "id": "48281f4ac108",
+   "ts": "2026-12-22T16:00:41Z",
+   "headline": "Persia International Bank's board applies to UK court for administration, Bank of England says",
+   "detail": "The Bank of England said on Tuesday that the UK-based lender's board has asked a British court to put it into administration. The bank cited difficulties following the UK's reimposition of sanctions on it last year, Reuters reports.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "e35a22740900c1b0"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bgdsdj5v2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bgdsdj5v2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "27e52e47964e",
+   "created_at": "2026-12-22T16:01:43Z"
+  },
+  {
+   "id": "f3d4e1ca2fa0",
+   "ts": "2026-12-22T15:30:33Z",
+   "headline": "US holiday spending rises 5% from 2025, Visa data show",
+   "detail": "Visa spending data show US consumers spent 5% more this holiday season than in 2025, Reuters reports. The increase came in a year of high grocery inflation and rising fuel costs.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b5a55a654bc8550a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5benvogxt24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5benvogxt24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "954ccc8daeb4",
+   "created_at": "2026-12-22T15:31:38Z"
+  },
+  {
+   "id": "701a6105718a",
+   "ts": "2026-12-22T15:00:14Z",
+   "headline": "Sterling edges up against the dollar but slips versus the euro after UK GDP revision and borrowing figures",
+   "detail": "Reuters reports the pound made a small gain against the dollar on Tuesday and fell against the euro. The moves followed a downward revision to UK third-quarter GDP and lower-than-expected public borrowing.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "f426e6e57cb7be71"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bcxp5qez2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bcxp5qez2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a2734db38108",
+   "created_at": "2026-12-22T15:01:30Z"
+  },
+  {
+   "id": "c5551f01098b",
+   "ts": "2026-12-22T14:25:06Z",
+   "headline": "Saudi cabinet restates kingdom's commitment to stable global energy markets and dependable supply",
+   "detail": "Saudi Arabia's cabinet made the statement on Tuesday, according to the state news agency, as reported by Reuters. No figures on output or exports were given in the report.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "4afbed4a456ac406"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bayurkmm2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bayurkmm2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "dee523a79969",
+   "created_at": "2026-12-22T14:26:02Z"
+  },
+  {
+   "id": "1353ac5e5d94",
+   "ts": "2026-12-22T14:15:15Z",
+   "headline": "European Commission says EU is prepared to defend its interests after US Congress approves MATCH Act",
+   "detail": "A European Commission spokesperson made the statement on Tuesday, following approval of the MATCH Act by the US Congress, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b315cf8b7cadf62c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5bahaueja2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5bahaueja2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e5d827f0e2c0",
+   "created_at": "2026-12-22T14:15:57Z"
+  },
+  {
+   "id": "8c60cffdcb6c",
+   "ts": "2026-12-22T13:00:23Z",
+   "headline": "Iraqi PM says drone hit vehicle in southern Iraq; Iranian Guards and militia commander reported killed",
+   "detail": "Iraqi Prime Minister Ali al-Zaidi says a drone struck a vehicle in southern Iraq on Monday, Reuters reports. Regional officials and Iranian media say members of Iran's Revolutionary Guards and an Iraqi militia commander were killed.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "4fef0e49ba511f37"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5b4bfik3r2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5b4bfik3r2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6ef2c6c9de26",
+   "created_at": "2026-12-22T13:01:25Z"
+  },
+  {
+   "id": "7ee74c0e6d45",
+   "ts": "2026-12-22T12:40:15Z",
+   "headline": "France to decide in early January whether fuel-price relief runs past 31 January, government spokesperson says",
+   "detail": "French government spokesperson Mathieu Lefevre told Franceinfo on Tuesday that the review will take place in early January, Reuters reports. He also urged retailers to keep fuel discounts in place until the end of February.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "9980ff3945017e4e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5b35eydfy2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5b35eydfy2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7f9f41a452d9",
+   "created_at": "2026-12-22T12:40:59Z"
+  },
+  {
+   "id": "92a83c0f22d8",
+   "ts": "2026-12-22T12:35:07Z",
+   "headline": "Riksbank minutes show Sweden's central bank expects to lift its policy rate some way into 2027",
+   "detail": "Sweden's Riksbank published the minutes of its latest policy meeting on Tuesday, setting out an expectation that its policy rate will be raised some time into 2027, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "9d65c54d32b97617"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5b2u7lwg42h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5b2u7lwg42h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "64c4b70ce5b9",
+   "created_at": "2026-12-22T12:35:51Z"
+  },
+  {
+   "id": "e0983cb9cabf",
+   "ts": "2026-12-22T12:15:09Z",
+   "headline": "Most Gulf stock markets slip in early Tuesday trade as Saudi-Houthi hostilities resume and hopes of a diplomatic deal fade",
+   "detail": "Reuters reports that most major Gulf share indices fell in early trading on Tuesday 22 December. It cites rising maritime tensions, renewed fighting between Saudi Arabia and the Houthis, and dimming prospects of a diplomatic breakthrough.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "db69affe4e3e2aa0"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5azqjcigd24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5azqjcigd24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9b9aed1833da",
+   "created_at": "2026-12-22T12:16:00Z"
+  },
+  {
+   "id": "60c664d28ff5",
+   "ts": "2026-12-22T10:51:22Z",
+   "headline": "Semiconductor shares drop after US lawmakers pass chip export restrictions, FT reports",
+   "detail": "The FT reports declines in chip stocks following the passage of US export-control legislation on Monday. It says the measure risks renewed trade friction between the US and China.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "45fe805136dbcf47"
+   ],
+   "sources": [
+    {
+     "author": "iankmsmith.ft.com",
+     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n5av2okpis2g",
+     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n5av2okpis2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e9b9651b64d0",
+   "created_at": "2026-12-22T10:56:08Z"
+  },
+  {
+   "id": "4cf431d31933",
+   "ts": "2026-12-22T10:34:58Z",
+   "headline": "Income tax sharing plan for England's mayors puts stability ahead of growth incentives, Resolution Foundation report finds",
+   "detail": "The Resolution Foundation has published a report on plans for England's mayors to retain a share of income tax from 2028. It models how far funding could diverge between mayors over the first decade.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "eda12d3252875e4e"
+   ],
+   "sources": [
+    {
+     "author": "jamessmithniesr.bsky.social",
+     "uri": "at://did:plc:dexo2jmyeby7i3tljuqjzbjg/app.bsky.feed.post/3n5au5e5b4k26",
+     "url": "https://bsky.app/profile/jamessmithniesr.bsky.social/post/3n5au5e5b4k26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "774454f04a0e",
+   "created_at": "2026-12-22T10:35:56Z"
+  },
+  {
+   "id": "47c66be4f78e",
+   "ts": "2026-12-22T10:10:07Z",
+   "headline": "UK public sector net borrowing comes in at £8.7bn in November, below expectations",
+   "detail": "Official figures put British public sector net borrowing at £8.7bn ($11.1bn) in November, Reuters reports. The total was lower than expected.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "af26c8bd58b61521"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5asqvz5u42o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5asqvz5u42o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "bee9730ce9eb",
+   "created_at": "2026-12-22T10:11:00Z"
+  },
+  {
+   "id": "e53da83c9eb6",
+   "ts": "2026-12-22T09:30:20Z",
+   "headline": "UK third-quarter GDP growth is revised down to 0.6% from an initial 0.7%, ONS says",
+   "detail": "The Office for National Statistics said on Tuesday that the economy grew by 0.6% in July to September, below its first estimate of 0.7%. Reuters reports that growth is expected to weaken in late 2026 and next year.",
+   "category": "data",
+   "importance": 3,
+   "source_event_ids": [
+    "ec31535ec2312479"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5aqjrwed42s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5aqjrwed42s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3f41f7f3aec2",
+   "created_at": "2026-12-22T09:31:15Z"
+  },
+  {
+   "id": "afacb3e51bf4",
+   "ts": "2026-12-22T09:05:06Z",
+   "headline": "Iran's security chief vows retaliation after three Iranians are reported killed in southern Iraq blast",
+   "detail": "Mohsen Rezaei made the comment after Iran's consulate in Basra said a vehicle explosion in southern Iraq had killed three Iranian citizens, Reuters reports on 22 December.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "bf5affbb5325a8ce"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5ap4o72ph2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5ap4o72ph2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2df3e2103a25",
+   "created_at": "2026-12-22T09:05:54Z"
+  },
+  {
+   "id": "4f68bd7bc358",
+   "ts": "2026-12-22T07:10:09Z",
+   "headline": "RBA says policy must remain restrictive for some time after five rate rises this year",
+   "detail": "Australia's central bank board judges policy is probably tight enough to contain inflation after five rate rises this year, Reuters reports on 22 December. It also sees two-sided risks to the economy in 2027.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "06306b306bdff41a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5aip4qp542o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5aip4qp542o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "86b6c7724f79",
+   "created_at": "2026-12-22T07:10:53Z"
+  },
+  {
+   "id": "11c1971c32f9",
+   "ts": "2026-12-22T05:52:26Z",
+   "headline": "Italy's parliament set to approve 2027 budget with incentives for young workers and families, FT reports",
+   "detail": "The Financial Times reports that the budget also includes a new path to early retirement, ahead of a general election next year.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "21f6560d0b383233"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5aee6vd4j2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5aee6vd4j2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38bf202aeb1f",
+   "created_at": "2026-12-22T06:05:50Z"
+  },
+  {
+   "id": "f0046211da37",
+   "ts": "2026-12-22T05:26:27Z",
+   "headline": "China calls in chipmakers CXMT and YMTC over threat from planned US export controls, FT reports",
+   "detail": "The Financial Times reports that the two companies were summoned to report on their stocks of key chipmaking equipment targeted by the US legislation.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "87d758324daab7c9"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5acvoimm72c",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5acvoimm72c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38bf202aeb1f",
+   "created_at": "2026-12-22T06:05:50Z"
+  },
+  {
+   "id": "640d49ab73d4",
+   "ts": "2026-12-22T05:26:27Z",
+   "headline": "Euro heads for its largest annual fall in over ten years amid French bond sell-off and high energy costs, FT reports",
+   "detail": "The Financial Times reports that a sell-off in French government bonds and elevated energy prices have helped wipe out most of the gains the euro made last year.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "9b7cf74ac2de9860"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n5acvowz6p2v",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n5acvowz6p2v"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38bf202aeb1f",
+   "created_at": "2026-12-22T06:05:50Z"
+  },
+  {
+   "id": "d8ee60c622b9",
+   "ts": "2026-12-22T05:10:06Z",
+   "headline": "South Korea sharply raises its economic growth projections amid global AI chip boom",
+   "detail": "South Korea's finance ministry said on Tuesday it expects stronger growth next year and will focus economic policy on addressing inequality, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "91808dd0a7b41953"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5abyhevxe2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5abyhevxe2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38bf202aeb1f",
+   "created_at": "2026-12-22T06:05:50Z"
+  },
+  {
+   "id": "d8ad532f3b3c",
+   "ts": "2026-12-22T04:30:20Z",
+   "headline": "Oil steady on Tuesday as Saudi crude exports reach highest since February and ships are attacked in Hormuz",
+   "detail": "Reuters reports little change in oil prices on Tuesday, with attacks on ships in the Strait of Hormuz offset by a surge in Saudi crude exports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "7e4e0762c185ad45"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5a7rdkkga2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5a7rdkkga2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
+  {
+   "id": "cc105963084b",
+   "ts": "2026-12-22T03:50:12Z",
+   "headline": "Dollar steadies near 21-month high before US inflation data, while gold slips on Fed rate rise expectations",
+   "detail": "Reuters reports the dollar steadied on Tuesday after profit-taking, with a key US inflation reading due later in the week. Gold fell to its weakest in nearly three weeks as expectations of further US rate rises weighed.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "529d87221e5c7887",
+    "ae19eb64b75eacba"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5a5jlinxr2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5a5jlinxr2o"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5a774mxhr2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5a774mxhr2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
+  {
+   "id": "54fb2f5c3c7e",
+   "ts": "2026-12-22T00:50:12Z",
+   "headline": "Iran's Revolutionary Guards say they hit a US Patriot system at a military base in Kuwait",
+   "detail": "The IRGC made the claim on Tuesday, while Kuwait's army said it was responding to hostile drone and missile threats, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "e6437de8f3d21ddb"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n57thpempn2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n57thpempn2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
+  {
+   "id": "10ff770d5da3",
+   "ts": "2026-12-22T00:27:21Z",
+   "headline": "AI could leave a £110bn gap in UK public finances, IPPR think-tank says",
+   "detail": "The IPPR says the government needs to overhaul the tax system, particularly if AI changes the way income is generated, the FT reports.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "0f48771d0d00c8e7"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n57s6u47dl2t",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n57s6u47dl2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
+  {
+   "id": "b329e3f97bc0",
+   "ts": "2026-12-22T00:10:11Z",
+   "headline": "Trump signs proclamation placing a 100% tariff on US imports of anthracite coal",
+   "detail": "The White House said on Monday the measure was based on national security concerns linked to anthracite's use in domestic steelmaking, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "d626d27d60ed22d9"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n57ra5vnpy2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n57ra5vnpy2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "761dea51596c",
+   "created_at": "2026-12-22T06:01:24Z"
+  },
+  {
+   "id": "bb8fc7396079",
+   "ts": "2026-12-21T21:43:57Z",
+   "headline": "US House votes through chip export-control bill aimed at limiting China's access to sensitive American technology",
+   "detail": "The US House of Representatives approved semiconductor export-control legislation on Monday, Reuters reports. The vote follows growing pressure on lawmakers over Chinese access to US technology and questions about Nvidia.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "65f0f34df89c6c89"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n57j2obfvk25",
+     "url": "https://bsky.app/profile/reuters.com/post/3n57j2obfvk25"
+    }
+   ],
+   "model": "opus",
+   "run_id": "499dd109c112",
+   "created_at": "2026-12-21T21:46:01Z"
+  },
+  {
+   "id": "b5f2d61d74ac",
+   "ts": "2026-12-21T21:25:06Z",
+   "headline": "Americans' minimum pay to accept a new job hits a series high in November, New York Fed survey finds",
+   "detail": "The Federal Reserve Bank of New York published the survey on Monday. It also showed a decline in the wage respondents expect to be offered for a new job.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b94280d5dfc5245a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n57hyxzfcm2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n57hyxzfcm2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3cbae5777b12",
+   "created_at": "2026-12-21T21:25:48Z"
+  },
+  {
+   "id": "a9985aa597f1",
+   "ts": "2026-12-21T16:15:14Z",
+   "headline": "ECB's Santos Pereira says second-round effects from higher inflation are still contained",
+   "detail": "European Central Bank policymaker Alvaro Santos Pereira said on Monday that inflation has risen more than expected because of higher energy prices, but there have been no significant second-round effects, according to Reuters.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "70aafb754e724d49"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56woveakv2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56woveakv2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6399a1717cd2",
+   "created_at": "2026-12-21T16:16:00Z"
+  },
+  {
+   "id": "274eaeb53ae6",
+   "ts": "2026-12-21T16:10:41Z",
+   "headline": "Federal Reserve completes its review of how exposed banks are to private credit, Semafor reports",
+   "detail": "Semafor reports that the Federal Reserve has finished a review of bank exposure to private credit. The review involved visits to about 20 banks, including JPMorgan, Barclays, Wells Fargo and Morgan Stanley.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "0d54bed1fb6a945e"
+   ],
+   "sources": [
+    {
+     "author": "semafor.com",
+     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n56wgrnjob2m",
+     "url": "https://bsky.app/profile/semafor.com/post/3n56wgrnjob2m"
+    }
+   ],
+   "model": "opus",
+   "run_id": "846114188ab9",
+   "created_at": "2026-12-21T16:11:17Z"
+  },
+  {
+   "id": "2a4d79d94ec0",
+   "ts": "2026-12-21T15:48:17Z",
+   "headline": "EU and UK approve a delay to post-Brexit electric vehicle trade terms, avoiding 10% tariffs on cars traded between them",
+   "detail": "The Financial Times reports that the EU and UK have approved changes to the post-Brexit trade deal that stop 10% levies from applying to cars moving between the two markets. Earlier reports had said the two sides were set to agree the delay on Monday.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "7816cbf3b48f007e"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n56v6pbkqy2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n56v6pbkqy2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a68438fe8aec",
+   "created_at": "2026-12-21T15:50:58Z"
+  },
+  {
+   "id": "f35733cfe32b",
+   "ts": "2026-12-21T14:45:11Z",
+   "headline": "UK vacancies have dropped 44% since 2022 as hiring slows, hitting young workers hardest, Resolution Foundation says",
+   "detail": "The Resolution Foundation says hiring has slowed across the UK economy since 2022, with young workers disproportionately affected. It says vacancies are down 44% and are below their 2022 level in every industry.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "f91e7e07612dad6d"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n56rnuwpfs2f",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n56rnuwpfs2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "71fd79a44a1f",
+   "created_at": "2026-12-21T14:46:13Z"
+  },
+  {
+   "id": "7616b7c14099",
+   "ts": "2026-12-21T14:10:11Z",
+   "headline": "UK retail sales fall back in December after a strong November, CBI survey shows",
+   "detail": "The CBI's distributive trades survey, published on Monday, showed British retail sales weakening in December following a strong November. Reuters reported that the slowdown may be linked to households cutting spending as inflation rises.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "47bfc4b406a73431"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56ppbsyyh2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56ppbsyyh2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "bc9e713bc459",
+   "created_at": "2026-12-21T14:10:58Z"
+  },
+  {
+   "id": "9e061c24e869",
+   "ts": "2026-12-21T13:53:47Z",
+   "headline": "European gas prices fall sharply as mild weather eases worries about a supply squeeze, FT reports",
+   "detail": "The Financial Times reports that European natural gas prices fell sharply as mild weather eased fears of a supply crunch. It says natural gas futures have fallen by a third since late October.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "f90cbd00625eb3a7"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n56orxneac2q",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n56orxneac2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "86a7fcb893d2",
+   "created_at": "2026-12-21T13:55:47Z"
+  },
+  {
+   "id": "da6f69fb3b48",
+   "ts": "2026-12-21T13:45:11Z",
+   "headline": "Future of the Fed's rate-projection chart is unclear as Warsh overhauls its public communications, Reuters reports",
+   "detail": "Reuters reports that it is uncertain whether the Federal Reserve will keep its year-ahead interest rate projections while Warsh revamps how the central bank communicates. The report notes that each December's projections have more often than not ended up within a quarter of a percentage point of the policy rate a year later.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "8b2d0f7f6c102c2f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56ockowoa2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56ockowoa2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "30d1c1a37bec",
+   "created_at": "2026-12-21T13:46:00Z"
+  },
+  {
+   "id": "3ee6ef147297",
+   "ts": "2026-12-21T13:30:27Z",
+   "headline": "US bank regulators put on hold their long-awaited overhaul of bank liquidity rules, sources say",
+   "detail": "Reuters reports, citing people familiar with the matter, that US regulators have shelved the plan to revamp rules meant to help banks withstand liquidity crunches. The sources cited divisions among policymakers and competing projects.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "c92548b83307a6c2"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56niajdkz2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56niajdkz2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "173b387c1f0e",
+   "created_at": "2026-12-21T13:31:15Z"
+  },
+  {
+   "id": "487091b5c1d2",
+   "ts": "2026-12-21T11:36:42Z",
+   "headline": "EU member states fail to agree on 'Made in Europe' local content rules and car emissions as talks collapse",
+   "detail": "The Financial Times reports that EU talks on 'Made in Europe' local content requirements and car emissions rules have broken down because member states could not reach agreement.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "596cdb780becac4c"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n56h4th2pu2n",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n56h4th2pu2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f82f3dbaf6e4",
+   "created_at": "2026-12-21T11:40:59Z"
+  },
+  {
+   "id": "6a993200ea6c",
+   "ts": "2026-12-21T11:05:05Z",
+   "headline": "US Senate passes bill to restrict Chinese tech firms' access to advanced American AI chips",
+   "detail": "Reuters reports that the bill, which passed the Senate on Sunday, aims to make it harder for Chinese companies including Alibaba, Tencent and ByteDance to obtain advanced US AI chips, including through operations outside China.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "7a1bf9c2edbc9793"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56febzvb32o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56febzvb32o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4b76d6e16e7e",
+   "created_at": "2026-12-21T11:05:50Z"
+  },
+  {
+   "id": "56e0ddbdfdee",
+   "ts": "2026-12-21T10:50:08Z",
+   "headline": "Italy's government to hold confidence vote on its 2027 budget in the lower house on Monday after adding voter-friendly measures",
+   "detail": "Reuters reports that Italy's government will call a confidence vote in the Chamber of Deputies on Monday on its 2027 budget. The package was revised to add measures aimed at voters ahead of next year's national election.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "ee345af5a0bee84e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56ejkqzkc2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56ejkqzkc2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8fa3f56a1b6a",
+   "created_at": "2026-12-21T10:50:52Z"
+  },
+  {
+   "id": "27bf8df5d890",
+   "ts": "2026-12-21T10:45:11Z",
+   "headline": "Most Gulf stock markets fall on Monday after Houthi attacks on Saudi energy sites and more tanker strikes",
+   "detail": "Reuters reports that most major Gulf markets were lower in early Monday trade. It says attacks by Yemen's Iran-aligned Houthis on Saudi energy sites and a rise in tanker strikes in the Middle East had renewed concern about regional risk.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "ac408eb325ecd6b0"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n56eapsrc42g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n56eapsrc42g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "598f68056f8f",
+   "created_at": "2026-12-21T10:45:57Z"
+  },
+  {
+   "id": "50646fade609",
+   "ts": "2026-12-21T09:15:07Z",
+   "headline": "Philippine central bank governor expects economy to recover in 2027 and says a rate pause depends on inflation",
+   "detail": "The governor of the Philippine central bank said growth has probably bottomed out and should recover strongly as government infrastructure spending picks up again, Reuters reports. He said any pause in rate moves will depend on inflation.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "4b3f806e0489664b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5677o5cfv24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5677o5cfv24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4ae8437e4269",
+   "created_at": "2026-12-21T09:15:57Z"
+  },
+  {
+   "id": "faa82d00e4f6",
+   "ts": "2026-12-21T03:10:08Z",
+   "headline": "China keeps its benchmark lending rates unchanged for the 19th month in a row",
+   "detail": "China left its benchmark lending rates steady on Monday for the 19th successive month, Reuters reports. Markets had expected the decision.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "5c0b7deff4f9a6c8"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n55kszkn2t2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n55kszkn2t2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a784d7f44c5a",
+   "created_at": "2026-12-21T06:26:06Z"
+  },
+  {
+   "id": "41809355e3ee",
+   "ts": "2026-12-21T01:30:26Z",
+   "headline": "Oil rises in early Monday trade on concerns over Iranian and Houthi attacks on energy facilities and tankers",
+   "detail": "Reuters reports that oil prices rose early on Monday on continuing worries about attacks on oil and gas facilities and tankers by Iran and Yemen's Houthis. The Saudi-led coalition separately said the Houthis had attacked a pier at an industrial port in Jazan, southern Saudi Arabia.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "6f057e722774633a",
+    "55fedf0b82e3e7cd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n55fapymyq2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n55fapymyq2o"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n5554ubs3h2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n5554ubs3h2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a784d7f44c5a",
+   "created_at": "2026-12-21T06:26:06Z"
+  },
+  {
+   "id": "bcfb0b238a66",
+   "ts": "2026-12-18T22:15:19Z",
+   "headline": "US imposes new Iran-related sanctions aimed at Tehran's trade in petroleum and petrochemical products",
+   "detail": "The US State Department announced the new sanctions on Friday, targeting Iran's petroleum and petrochemical products trade, Reuters reports. No market reaction was reported.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "52148f3121e76266"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xzfz3bzf2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xzfz3bzf2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "86168777769b",
+   "created_at": "2026-12-18T22:15:56Z"
+  },
+  {
+   "id": "aad830f0be8f",
+   "ts": "2026-12-18T20:45:12Z",
+   "headline": "US Senate passes farm bill permitting year-round sales of higher-ethanol E15 gasoline",
+   "detail": "Reuters reports that the US Senate has approved a farm bill allowing E15 gasoline to be sold all year round, after years of lobbying by corn farmers and biofuel producers. Reuters says any relief for motorists facing high fuel prices is unlikely to be immediate.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "3fcda1c49f39ee95"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xueumwyf2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xueumwyf2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4784039b14cb",
+   "created_at": "2026-12-18T20:46:15Z"
+  },
+  {
+   "id": "6687219687bc",
+   "ts": "2026-12-18T20:40:15Z",
+   "headline": "EU and UK set to agree two-year delay to post-Brexit EV trade terms on Monday, avoiding January tariffs, sources say",
+   "detail": "Reuters, citing three people familiar with the matter, reports that the EU and Britain are expected on Monday to agree a two-year delay to the post-Brexit trade arrangement on electric vehicles. The delay would avoid 10% tariffs that were due to take effect in January.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "1184389a2c18c016"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xu3yzvmj2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xu3yzvmj2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "921d41b17241",
+   "created_at": "2026-12-18T20:40:57Z"
+  },
+  {
+   "id": "47bdabe288de",
+   "ts": "2026-12-18T19:50:14Z",
+   "headline": "UK halts new power grid connection offers for projects seeking links after 2030 while it overhauls the queue",
+   "detail": "The UK government said on Friday it will stop making new grid connection offers to projects that want to connect after 2030 while it reforms the connection queue process, Reuters reports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "828dc55b1cc316f7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xrcl7y4e24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xrcl7y4e24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4212b3086003",
+   "created_at": "2026-12-18T19:51:02Z"
+  },
+  {
+   "id": "2a558e1b44d9",
+   "ts": "2026-12-18T19:15:17Z",
+   "headline": "Fed's Williams says demand-driven inflation points to a need for tighter US monetary policy",
+   "detail": "New York Fed President John Williams told CNBC on Friday that the forces behind high inflation are shifting towards demand and call for a tighter policy stance from the Federal Reserve, Reuters reports.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "e42342df4b4b40a3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xpe3stip2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xpe3stip2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "04c40b0e7d8e",
+   "created_at": "2026-12-18T19:15:57Z"
+  },
+  {
+   "id": "a87a05955087",
+   "ts": "2026-12-18T18:45:11Z",
+   "headline": "US consumer sentiment improves in December though inflation worries persist, survey shows",
+   "detail": "A survey released on Friday shows US consumer sentiment improved in December, Reuters reports. It says uncertainty about the economic outlook has not gone away. The report gives no figures.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "f83d56276b8072ca"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xnoahsm32f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xnoahsm32f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "38e6aa6c31fa",
+   "created_at": "2026-12-18T18:45:58Z"
+  },
+  {
+   "id": "9095583fbe2f",
+   "ts": "2026-12-18T18:35:08Z",
+   "headline": "US current account deficit widens sharply in the third quarter as AI investment pushes goods imports to a record",
+   "detail": "Reuters reports that the US current account deficit widened sharply in the third quarter. Business spending on artificial intelligence lifted goods imports to a record high.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "4a3674261917ddf2"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xn4bzvoj2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xn4bzvoj2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7692f4cc41c2",
+   "created_at": "2026-12-18T18:35:48Z"
+  },
+  {
+   "id": "2d8deb48f4f8",
+   "ts": "2026-12-18T17:50:14Z",
+   "headline": "RBI minutes show most Indian rate setters backed an outsized hike to anchor inflation expectations",
+   "detail": "Minutes of the Reserve Bank of India's policy meeting, released on Friday, show most members favoured a larger rate rise to reinforce the central bank's inflation-fighting credibility as price pressures broaden, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b8487f374f206ec3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xklyoe2a2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xklyoe2a2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "84b30b2d883e",
+   "created_at": "2026-12-18T17:50:55Z"
+  },
+  {
+   "id": "0156a4327ac3",
+   "ts": "2026-12-18T17:40:12Z",
+   "headline": "Trump to receive White House recommendation on whether to fire Fed Governor Cook soon, Hassett says",
+   "detail": "White House economic adviser Kevin Hassett said on Friday that President Trump will soon review a report recommending whether to dismiss Federal Reserve Governor Lisa Cook. The report follows a White House hearing earlier this week on her alleged false statements on mortgage applications, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "469410a160c180ee"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xk22drgb2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xk22drgb2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "738ec6ca6505",
+   "created_at": "2026-12-18T17:41:08Z"
+  },
+  {
+   "id": "0e66790a96b9",
+   "ts": "2026-12-18T17:10:12Z",
+   "headline": "UAE stock markets fall on Friday as Iranian tanker strikes raise fresh shipping risk fears in the region",
+   "detail": "Reuters reports that UAE equities declined on Friday. Maritime security sources said Iran had hit at least eight oil tankers across the Middle East in the previous 24 hours, and Tehran has denied any serious talks with the US.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "4853bd602b8e01b1"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xiefwaos23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xiefwaos23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "265064c41de0",
+   "created_at": "2026-12-18T17:11:01Z"
+  },
+  {
+   "id": "7d295374ba59",
+   "ts": "2026-12-18T15:25:05Z",
+   "headline": "BoE's Mann says central banks should act early to head off high inflation risk, after backing a hike this week",
+   "detail": "MPC member Catherine Mann, one of the minority who voted unsuccessfully to raise Bank Rate at this week's meeting, said central banks should move early against the risk of high inflation, Reuters reports.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "6c8dd73c6cd42fa4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xcih4pza24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xcih4pza24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "80b1331a4706",
+   "created_at": "2026-12-18T15:25:55Z"
+  },
+  {
+   "id": "af0821820275",
+   "ts": "2026-12-18T15:10:11Z",
+   "headline": "Dutch central bank raises its Netherlands growth outlook for this year and next as AI investment lifts chip exports",
+   "detail": "The Dutch central bank (DNB) said on Friday that the Dutch economy will grow much faster this year and next than it had previously forecast. It said global investment in artificial intelligence is boosting exports from the country's semiconductor sector.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "151af696da969956"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4xbnsiu7n2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4xbnsiu7n2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "570965eb32c9",
+   "created_at": "2026-12-18T15:10:58Z"
+  },
+  {
+   "id": "56a28c0628be",
+   "ts": "2026-12-18T14:26:00Z",
+   "headline": "FT says US Treasury Secretary Bessent's 'stealth QE' is stepping up and is already straining funding markets",
+   "detail": "The Financial Times published an analysis piece saying US Treasury Secretary Scott Bessent's approach, which it calls 'stealth QE', is intensifying. The FT reports that it is already causing some stress in funding markets.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "bf726cade7c41daa"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4x76snizf2q",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4x76snizf2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "82c8d66989c5",
+   "created_at": "2026-12-18T14:31:10Z"
+  },
+  {
+   "id": "e41d8cb13e98",
+   "ts": "2026-12-18T13:53:17Z",
+   "headline": "UK government abandons target for 95% of Britain's electricity to come from low-carbon sources by 2030",
+   "detail": "The Financial Times reports that the government has dropped the 2030 clean power pledge, which was introduced by Ed Miliband and aimed for 95% of electricity in Britain to come from low-carbon sources.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "fa7c348a75a16746"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4x5ecobhe2t",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4x5ecobhe2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8d90b07f144d",
+   "created_at": "2026-12-18T13:55:48Z"
+  },
+  {
+   "id": "b35f2e00ba27",
+   "ts": "2026-12-18T13:45:08Z",
+   "headline": "UK government proposes giving Mayoral Strategic Authorities a share of basic-rate income tax receipts, Resolution Foundation notes",
+   "detail": "The Resolution Foundation reports that the government plans to give Mayoral Strategic Authorities a share of basic-rate income tax receipts. In the think tank's view, assigning only basic-rate receipts, not all income tax, puts areas on a more equal footing.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "c976de9f49731e1b"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4x4vpudev23",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4x4vpudev23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "adf0d164ccb7",
+   "created_at": "2026-12-18T13:45:53Z"
+  },
+  {
+   "id": "6cd2c4518e87",
+   "ts": "2026-12-18T13:30:34Z",
+   "headline": "China's crude imports return to pre-war levels in November for the first time despite Iran blockade",
+   "detail": "An economist notes that China's November crude imports were back at pre-war levels even though the Iran blockade remains in place, leaving about 2 mb/d of supply missing. He attributes the rise to China buying more from other sources while oil prices are lower.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "6c10f1ddf10dc79f"
+   ],
+   "sources": [
+    {
+     "author": "robin-j-brooks.bsky.social",
+     "uri": "at://did:plc:ud2qlpa2iyw2yamklvfl246q/app.bsky.feed.post/3n4x43opvyc2k",
+     "url": "https://bsky.app/profile/robin-j-brooks.bsky.social/post/3n4x43opvyc2k"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2de89a4765ea",
+   "created_at": "2026-12-18T13:31:12Z"
+  },
+  {
+   "id": "3405163127d5",
+   "ts": "2026-12-18T13:30:28Z",
+   "headline": "Goldman Sachs, Citigroup and BofA now forecast a 25bp BoE rate rise in February after Thursday's hold",
+   "detail": "Reuters reports that the three brokerages moved their expected timing for a Bank of England rate rise to February. The Bank unexpectedly held rates on Thursday but signalled another increase.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "693e01f488252c52"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4x43ivc222l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4x43ivc222l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2de89a4765ea",
+   "created_at": "2026-12-18T13:31:12Z"
+  },
+  {
+   "id": "d15b69f77815",
+   "ts": "2026-12-18T13:10:10Z",
+   "headline": "Bank of France lowers its growth forecasts, citing energy prices, higher borrowing costs and political uncertainty",
+   "detail": "On Friday the Bank of France cut its growth forecasts for the French economy. It said a renewed rise in energy prices, higher borrowing costs and political uncertainty would delay France's gradual recovery over the coming years, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "1f2bc489f529b10f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4x2x6sehy2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4x2x6sehy2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7892451e2365",
+   "created_at": "2026-12-18T13:11:16Z"
+  },
+  {
+   "id": "15f2d53fe73c",
+   "ts": "2026-12-18T12:40:13Z",
+   "headline": "ECB policymakers clashed over staff inflation projections at Thursday's meeting, sources tell Reuters",
+   "detail": "People familiar with the discussions told Reuters that at Thursday's ECB meeting, policymakers disagreed over the inflation projections and the risks around them. Some argued that staff were overestimating future price growth.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "32ddbd8567de5ebc"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wzbnj4qw2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wzbnj4qw2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "fa97af53fdbf",
+   "created_at": "2026-12-18T12:40:57Z"
+  },
+  {
+   "id": "129a2d7e7942",
+   "ts": "2026-12-18T12:01:08Z",
+   "headline": "BoE Deputy Governor Ramsden describes a February rate rise as likely, as MPC watches for second-round effects of energy shock",
+   "detail": "Bloomberg reports Ramsden's description of a rise at February's meeting, and says the MPC is watching for evidence that firms and wage bargainers are passing on the energy shock. The report follows Thursday's hold, when four of the nine MPC members voted for an immediate increase.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "bf9e35b06886cc51"
+   ],
+   "sources": [
+    {
+     "author": "philaldrick.bsky.social",
+     "uri": "at://did:plc:izljvq2jlmv7tyix54lxhek5/app.bsky.feed.post/3n4wx3r4xwc2f",
+     "url": "https://bsky.app/profile/philaldrick.bsky.social/post/3n4wx3r4xwc2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1b047e707d57",
+   "created_at": "2026-12-18T12:05:47Z"
+  },
+  {
+   "id": "65c3924b3e59",
+   "ts": "2026-12-18T11:15:09Z",
+   "headline": "German consumer sentiment expected to weaken in January as high energy and food prices squeeze households, survey shows",
+   "detail": "A survey published on Friday and reported by Reuters points to German consumer mood worsening again in January. It names high energy and food prices as the strain on households. The report gives no index figure.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "315008d0f4fa79c1"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wujjxecw2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wujjxecw2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "02181fb8a423",
+   "created_at": "2026-12-18T11:15:55Z"
+  },
+  {
+   "id": "baf6841b31a2",
+   "ts": "2026-12-18T11:05:06Z",
+   "headline": "ECB's Moulin says euro area rates are still very moderate despite three hikes this year",
+   "detail": "In a Le Figaro interview published on Friday, French ECB policymaker Emmanuel Moulin said ECB interest rates remain very moderate, with inflation still above target, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "43dc370cb5b859f4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wtxkegjq2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wtxkegjq2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1a74538f732e",
+   "created_at": "2026-12-18T11:05:45Z"
+  },
+  {
+   "id": "5efe8f4deb2b",
+   "ts": "2026-12-18T11:03:13Z",
+   "headline": "UK CPI inflation holds at 3.6% in November, slightly below market expectations, Resolution Foundation says",
+   "detail": "The Resolution Foundation says November inflation was 3.6%, the same rate as October. Cheaper petrol lowered transport inflation, but higher clothing and food costs mostly offset it.",
+   "category": "data",
+   "importance": 3,
+   "source_event_ids": [
+    "d4de9b002e94dcf3"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4wtu6mg2m2c",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4wtu6mg2m2c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1a74538f732e",
+   "created_at": "2026-12-18T11:05:45Z"
+  },
+  {
+   "id": "554362a1fa5e",
+   "ts": "2026-12-18T10:50:10Z",
+   "headline": "Turkey says it will act to protect its industrial interests under the EU customs union as the bloc pursues 'Made in Europe' rules",
+   "detail": "Turkey's Trade Ministry said on Friday it will take whatever measures are needed to defend its rights under its customs union with the EU as the bloc advances its proposed 'Made in Europe' rules, Reuters reports. No specific measures were announced.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "b8ca7f110e4a8054"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wt4tusru2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wt4tusru2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "8e967bc8ea37",
+   "created_at": "2026-12-18T10:50:56Z"
+  },
+  {
+   "id": "4c546b8be72e",
+   "ts": "2026-12-18T10:35:05Z",
+   "headline": "Japan unveils plans for record defence spending over the next five years",
+   "detail": "Reuters reports that Japan set out plans on Friday to upgrade its military with record defence spending over the coming five years. The plans follow reports that Japan intends to raise corporate tax in phases to help fund higher defence spending.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "2fba27bcbd990e0d"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wsbvgirg2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wsbvgirg2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "809d68635ea0",
+   "created_at": "2026-12-18T10:35:51Z"
+  },
+  {
+   "id": "9d0b7ae0c0b3",
+   "ts": "2026-12-18T09:40:11Z",
+   "headline": "China expected to keep benchmark lending rates unchanged for a 19th straight month on Monday, Reuters survey shows",
+   "detail": "A Reuters survey shows China is expected to leave its benchmark lending rates unchanged on Monday for a 19th consecutive month. Reuters links this to monetary tightening in major overseas economies, which it says may limit Beijing's room to ease despite weak domestic demand.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "3fe97abbb382d964"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wp7pphbf2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wp7pphbf2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "da1c70db6f4e",
+   "created_at": "2026-12-18T09:41:12Z"
+  },
+  {
+   "id": "e65bdd97e8fc",
+   "ts": "2026-12-18T08:55:39Z",
+   "headline": "UK retail sales rise unexpectedly by 0.3% in November, ONS says, helped by strong video game sales",
+   "detail": "The ONS reports that retail sales volumes rose 0.3% in November, an increase that was not expected. The FT reports that strong video game sales, including the release of Grand Theft Auto VI, were part of the reason.",
+   "category": "data",
+   "importance": 2,
+   "source_event_ids": [
+    "86630ca4b5195b20"
+   ],
+   "sources": [
+    {
+     "author": "iankmsmith.ft.com",
+     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n4wmq3ls7c2z",
+     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n4wmq3ls7c2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e83563e58b16",
+   "created_at": "2026-12-18T08:55:48Z"
+  },
+  {
+   "id": "9e8800c70e48",
+   "ts": "2026-12-18T08:05:05Z",
+   "headline": "Japan plans to raise corporate tax in phases by 2031 to fund higher defence spending, Reuters reports",
+   "detail": "Reuters says a draft of Japan's tax reform guidelines it has seen sets out a phased rise in the company tax rate by 2031. The aim is to help pay for a sharp increase in defence spending and limit new government borrowing.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "061619b0b5e56f55"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wjvohqbq2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wjvohqbq2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3e7dc78026d0",
+   "created_at": "2026-12-18T08:05:41Z"
+  },
+  {
+   "id": "5e1a85058867",
+   "ts": "2026-12-18T07:15:09Z",
+   "headline": "Yen holds firmer against the dollar on Friday after the Bank of Japan's rate rise",
+   "detail": "Reuters reports the yen stayed stronger against the dollar and Japan's Nikkei share average extended gains on Friday. This followed the widely expected Bank of Japan decision to raise rates to a 31-year high.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "9d81b783af100868"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wh4egivg24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wh4egivg24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "04719ddb14fd",
+   "created_at": "2026-12-18T07:15:51Z"
+  },
+  {
+   "id": "13a4a2054113",
+   "ts": "2026-12-18T06:05:07Z",
+   "headline": "Oil dips on Friday but is on course for a weekly gain of more than 5% after Iranian attacks on tankers",
+   "detail": "Reuters reports that the main oil benchmarks slipped on Friday but are on track to rise more than 5% this week. Iran's escalating attacks on tankers in the Middle East have revived concerns about supply disruption.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "e1d258fe6a51818f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4wd75noq52g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4wd75noq52g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ab63cb5c8f60",
+   "created_at": "2026-12-18T06:06:05Z"
+  },
+  {
+   "id": "dd310e9771b4",
+   "ts": "2026-12-18T04:20:08Z",
+   "headline": "Japan's core consumer inflation rises to 2.6% in November, its fastest pace in a year",
+   "detail": "Data released on Friday show Japan's core consumer prices rose 2.6% in November from a year earlier, Reuters reports. It is the fastest annual increase in a year.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "04a8cdc30e0f88e2"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4w5dg7em62g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4w5dg7em62g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ab63cb5c8f60",
+   "created_at": "2026-12-18T06:06:05Z"
+  },
+  {
+   "id": "fb1484013041",
+   "ts": "2026-12-18T03:09:28Z",
+   "headline": "Bank of Japan raises interest rates by a quarter point to a 31-year high",
+   "detail": "The Bank of Japan raised rates by a quarter point on Friday as Japanese inflation ran at its fastest pace in a year, the FT reports. Reuters had reported ahead of the decision that the BoJ would signal more rises as the yen weakens again.",
+   "category": "global_rates",
+   "importance": 3,
+   "source_event_ids": [
+    "01f6feed1a0c50c0",
+    "987775b32af93a73"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4vzf2iwnl2t",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4vzf2iwnl2t"
+    },
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vufgyagm24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vufgyagm24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6e81d7c4e1ab",
+   "created_at": "2026-12-18T06:01:22Z"
+  },
+  {
+   "id": "5e315362186f",
+   "ts": "2026-12-18T03:00:36Z",
+   "headline": "US bond yields rise steeply on Thursday after a sharp gain in oil prices, Reuters reports",
+   "detail": "A substantial rise in oil prices on Thursday drove a steep rise in bond yields, according to Reuters' Trading Day column. No yield levels were given.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "f6c2aea24b27c16c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vyv7omts2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vyv7omts2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6e81d7c4e1ab",
+   "created_at": "2026-12-18T06:01:22Z"
+  },
+  {
+   "id": "2219b7b89a56",
+   "ts": "2026-12-18T00:35:06Z",
+   "headline": "Bank of Mexico holds its benchmark rate at 6.25% and indicates rates are likely to stay on hold",
+   "detail": "Mexico's central bank kept its benchmark rate at 6.25% on Thursday, as expected, and signalled it would probably keep rates unchanged for the foreseeable future, Reuters reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "6707d51f6153212f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vqqzsgnp2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vqqzsgnp2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6e81d7c4e1ab",
+   "created_at": "2026-12-18T06:01:22Z"
+  },
+  {
+   "id": "b2fc07046fed",
+   "ts": "2026-12-18T00:05:05Z",
+   "headline": "Iran's foreign minister says Tehran and Washington have exchanged messages but no serious negotiations are under way",
+   "detail": "Iranian Foreign Minister Abbas Araqchi said this in an interview with state television on Thursday.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "d0c2963f51eeeb6f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vp3e736y2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vp3e736y2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6e81d7c4e1ab",
+   "created_at": "2026-12-18T06:01:22Z"
+  },
+  {
+   "id": "0d9a41017518",
+   "ts": "2026-12-17T23:10:10Z",
+   "headline": "US energy secretary says the US is in early talks with China on sending crude oil there for refining",
+   "detail": "US Energy Secretary Chris Wright said on Thursday that the talks aim to encourage energy companies to ship crude to China for refining, and that any deals would not be between governments.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "0d4f8298b7c0aaa8"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vlz62q6g2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vlz62q6g2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6e81d7c4e1ab",
+   "created_at": "2026-12-18T06:01:22Z"
+  },
+  {
+   "id": "5c1fc2ad50cb",
+   "ts": "2026-12-17T22:50:10Z",
+   "headline": "Russian refinery runs stay at post-Soviet lows in December after Ukrainian drone strikes, Reuters reports",
+   "detail": "Two industry sources told Reuters on Thursday that crude processing at Russian refineries has stayed at post-Soviet lows so far in December. Runs are at about half of the country's nominal refining capacity following Ukrainian drone attacks on the plants.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "63da28a667275ce3"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vkvfva4g24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vkvfva4g24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "45b4642bb849",
+   "created_at": "2026-12-17T22:50:53Z"
+  },
+  {
+   "id": "35508faed90a",
+   "ts": "2026-12-17T22:40:11Z",
+   "headline": "BoE cut its inflation outlook with Thursday's hold while the ECB hinted at a pause after hiking, Reuters reports",
+   "detail": "Reuters reports that the Bank of England unexpectedly held rates on Thursday and lowered its inflation outlook. The ECB signalled it may hold after its latest rise, and Reuters says the two moves could open a policy gap with the Federal Reserve in 2027.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "bd1a132819d319d0"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vkdjxyyp2a",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vkdjxyyp2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9caaaf1bf186",
+   "created_at": "2026-12-17T22:41:05Z"
+  },
+  {
+   "id": "f0aa6a47943b",
+   "ts": "2026-12-17T21:40:18Z",
+   "headline": "S&P warns over three-quarters of sovereign borrowers could fall to junk ratings by 2070 on ageing costs",
+   "detail": "S&P Global Ratings said on Thursday that more than three-quarters of the world's sovereign borrowers could be rated junk by 2070 unless governments tackle the rising cost of ageing populations, Reuters reports.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "c5a480eafdf30f6f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vgyhkwdg2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vgyhkwdg2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "4458c694ca6a",
+   "created_at": "2026-12-17T21:40:58Z"
+  },
+  {
+   "id": "c814ba7bdb85",
+   "ts": "2026-12-17T20:50:10Z",
+   "headline": "US bank stocks record their longest losing streak in at least two decades, Reuters reports",
+   "detail": "Reuters reports that US bank shares have fallen for their longest run in at least 20 years. It cites concerns about cybersecurity, economic growth and whether the AI trade can last.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "ff203b984b9db33b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ve6suf4l2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ve6suf4l2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "44cd392fae2f",
+   "created_at": "2026-12-17T20:50:59Z"
+  },
+  {
+   "id": "42d6bfaec0e7",
+   "ts": "2026-12-17T20:00:56Z",
+   "headline": "US import prices rise unexpectedly in November as food and capital goods costs climb",
+   "detail": "Reuters reports that US import prices rose unexpectedly in November. A small fall in fuel costs was outweighed by sharp increases for a range of goods, including food and capital goods.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "30b8dcd81cfc11ed"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vbgs44kf2l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vbgs44kf2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9938d6555d5f",
+   "created_at": "2026-12-17T20:01:17Z"
+  },
+  {
+   "id": "9bf871779d3e",
+   "ts": "2026-12-17T19:50:10Z",
+   "headline": "UK government weighs limits on gas-fired power station profits as part of energy market reforms",
+   "detail": "The UK government said on Thursday it is looking at new controls on the profits of gas-fired power stations as part of a wider energy market overhaul aimed at lowering bills and improving security of supply, Reuters reports.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "5e805f64b03416da"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4vatjwd242o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4vatjwd242o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e800ba246ac2",
+   "created_at": "2026-12-17T19:50:53Z"
+  },
+  {
+   "id": "85b82685e4a1",
+   "ts": "2026-12-17T19:35:04Z",
+   "headline": "UK to move £20bn of planned carbon capture funding into social and affordable housing under Burnham's 10-year plan",
+   "detail": "The government said on Thursday it will redirect £20bn ($26bn) previously earmarked for carbon capture to social and affordable housing, as part of PM Burnham's 10-year plan, Reuters reports.",
+   "category": "fiscal",
+   "importance": 2,
+   "source_event_ids": [
+    "e66252631b3f1c81"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4v7ykenjh2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4v7ykenjh2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6e819fecc57f",
+   "created_at": "2026-12-17T19:35:47Z"
+  },
+  {
+   "id": "f9c3e8194b2f",
+   "ts": "2026-12-17T19:00:55Z",
+   "headline": "US single-family housing starts fall to a 6-1/2-year low in November as permits drop sharply",
+   "detail": "Reuters reports that US single-family homebuilding dropped to its lowest in six and a half years in November and that permits for future construction fell steeply. It attributes the weaker demand to higher mortgage rates and inflation.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "322eee312a51140a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4v63hkjc52s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4v63hkjc52s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "6d161e4ead17",
+   "created_at": "2026-12-17T19:01:18Z"
+  },
+  {
+   "id": "a21a67b408ae",
+   "ts": "2026-12-17T18:15:10Z",
+   "headline": "Iran strikes at least eight oil tankers in 24 hours, the most in one day since the war began in February, sources say",
+   "detail": "Maritime security sources told Reuters on Thursday that Iran struck at least eight oil tankers in incidents across the Middle East over the previous 24 hours. Sources said it was the highest single-day total since the US-Israeli war with Iran began in February.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "ef75e6fd41a46010"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4v3jo3oox2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4v3jo3oox2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "095dfc0a5c71",
+   "created_at": "2026-12-17T18:16:16Z"
+  },
+  {
+   "id": "6dfb84f9629d",
+   "ts": "2026-12-17T17:50:10Z",
+   "headline": "Fed officials agree inflation must be curbed but differ on how far rates need to rise, Reuters reports",
+   "detail": "A Reuters review of this week's remarks by Federal Reserve officials found broad agreement on tackling high inflation. It found no consensus on how much further rates must rise to get there.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "1b17a6f1a588feb5"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4v24xhkrx2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4v24xhkrx2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "43686c64e650",
+   "created_at": "2026-12-17T17:50:58Z"
+  },
+  {
+   "id": "56fcf6611dba",
+   "ts": "2026-12-17T17:44:44Z",
+   "headline": "Provisional 2027-28 local government finance settlement raises overall English council funding, with wide variation, IFS says",
+   "detail": "The Institute for Fiscal Studies says the provisional local government finance settlement published today increases total funding for English councils next year. It adds that the effect differs widely across the country as funding redistribution and reform continue.",
+   "category": "fiscal",
+   "importance": 2,
+   "source_event_ids": [
+    "3fd379eb05f09aab"
+   ],
+   "sources": [
+    {
+     "author": "theifs.bsky.social",
+     "uri": "at://did:plc:migxim34fyw7yvdbzw5maym5/app.bsky.feed.post/3n4uztakhu723",
+     "url": "https://bsky.app/profile/theifs.bsky.social/post/3n4uztakhu723"
+    }
+   ],
+   "model": "opus",
+   "run_id": "a3ea3493f6f9",
+   "created_at": "2026-12-17T17:45:58Z"
+  },
+  {
+   "id": "26de343f055f",
+   "ts": "2026-12-17T17:40:15Z",
+   "headline": "US weekly jobless claims fall to their lowest level in more than 57 years",
+   "detail": "Reuters reports that new US claims for unemployment benefits fell last week to their lowest in more than 57 years. The report says this points to a rebound in nonfarm payrolls after November's unexpected decline.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "71c501c675f93512"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uzl7xzur24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uzl7xzur24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "39b9769c7cfb",
+   "created_at": "2026-12-17T17:40:55Z"
+  },
+  {
+   "id": "bcf6fd133a1b",
+   "ts": "2026-12-17T17:10:00Z",
+   "headline": "US House passes bill banning Chinese cars from the US until at least 2042 and sends it to Trump",
+   "detail": "Reuters reports the US House approved the legislation by a large majority on Thursday, calling it the most significant auto legislation in decades. The bill now goes to President Trump for approval.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "3288e1f38ea082f0"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uxv4mgnk2z",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uxv4mgnk2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "fa96eaa1e4da",
+   "created_at": "2026-12-17T17:10:55Z"
+  },
+  {
+   "id": "002d92825d1d",
+   "ts": "2026-12-17T17:05:05Z",
+   "headline": "BoE signals Bank Rate could rise at its next meeting in February after surprising investors with a hold",
+   "detail": "Reuters reports that the Bank of England said a rate increase might come at its February meeting. The decision to hold rates had wrong-footed investors.",
+   "category": "boe",
+   "importance": 2,
+   "source_event_ids": [
+    "27cec21033792a74"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uxmdiu2g23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uxmdiu2g23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b98e88d7e1c8",
+   "created_at": "2026-12-17T17:05:46Z"
+  },
+  {
+   "id": "fbf29f5cdbc4",
+   "ts": "2026-12-17T16:55:38Z",
+   "headline": "PM Burnham publishes the government's 10-year plan as a 202-page document titled Hope for Britain",
+   "detail": "The Financial Times reports that the Prime Minister unveiled the plan on Thursday, setting out the government's long-term agenda in a 202-page document.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "5ffeba2e8ff2c9bc"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4ux3igrf22t",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4ux3igrf22t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9dae4d16a9f6",
+   "created_at": "2026-12-17T16:55:56Z"
+  },
+  {
+   "id": "be5c513d804b",
+   "ts": "2026-12-17T16:36:06Z",
+   "headline": "China's 10-year government bond yield drops below 1.5% for the first time on record",
+   "detail": "Semafor reports that China's 10-year bond yield has fallen below 1.5% for the first time on record. It says investors are betting that growth in China will weaken further.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "b3b7449bfbd2f3d8"
+   ],
+   "sources": [
+    {
+     "author": "semafor.com",
+     "uri": "at://did:plc:2jwxoziacifmtqa5felhqms6/app.bsky.feed.post/3n4uvyisvc62a",
+     "url": "https://bsky.app/profile/semafor.com/post/3n4uvyisvc62a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b74e5d82b5e6",
+   "created_at": "2026-12-17T16:36:11Z"
+  },
+  {
+   "id": "69686e82a785",
+   "ts": "2026-12-17T16:10:09Z",
+   "headline": "Iran's Revolutionary Guards say two oil tankers struck naval mines and caught fire in the east of the Strait of Hormuz",
+   "detail": "Reuters reports that the Revolutionary Guards navy said on Thursday the two tankers exploded during oil transfers after hitting mines. It called the incident part of a new phase of controlling maritime traffic in the waterway.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "720afb768969fb9b"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uuk4hky52f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uuk4hky52f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "2deaea45aaa4",
+   "created_at": "2026-12-17T16:11:03Z"
+  },
+  {
+   "id": "60bccb5dd99b",
+   "ts": "2026-12-17T16:05:06Z",
+   "headline": "Cyberattack disrupts Orlen gas trading and its Czech and Lithuanian operations; Plock refinery cut off from IT systems",
+   "detail": "A spokesperson for Polish energy group Orlen said a cyberattack on Thursday disrupted its gas trading and forced the Plock refinery to disconnect from IT systems, Reuters reports. The attack also hit its Czech and Lithuanian operations.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "38bf05e38bd609cf"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4uub3ani72q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4uub3ani72q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "270ae4949e58",
+   "created_at": "2026-12-17T16:05:50Z"
+  },
+  {
+   "id": "a29499f026bd",
+   "ts": "2026-12-17T14:15:23Z",
+   "headline": "UK petrol falls to 150p a litre in November, its lowest since the summer, Resolution Foundation says",
+   "detail": "The Resolution Foundation says fuel has been the largest single source of upward pressure on UK inflation this year. It says petrol fell to 150p a litre in November and diesel fell by less.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "bb92cc198e2f3d1f"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4uo4vfyjf27",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4uo4vfyjf27"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7afa0c80d544",
+   "created_at": "2026-12-17T14:16:01Z"
+  },
+  {
+   "id": "528f529b6339",
+   "ts": "2026-12-17T14:03:42Z",
+   "headline": "PM Burnham's 10-year plan ring-fences an extra £20bn for council housebuilding, Inside Housing reports",
+   "detail": "Inside Housing reports that the prime minister has announced an additional £20bn for council housebuilding as part of the government's 10-year plan. A housing journalist says the funding has come from carbon capture and storage.",
+   "category": "fiscal",
+   "importance": 2,
+   "source_event_ids": [
+    "d0f4f95f1cf99e8d"
+   ],
+   "sources": [
+    {
+     "author": "jessmccabe.bsky.social",
+     "uri": "at://did:plc:rhp4ewnam6yfz4qn5d3ijzoa/app.bsky.feed.post/3n4unhyi54c2n",
+     "url": "https://bsky.app/profile/jessmccabe.bsky.social/post/3n4unhyi54c2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ad9f8c66fd70",
+   "created_at": "2026-12-17T14:06:11Z"
+  },
+  {
+   "id": "5635c1398299",
+   "ts": "2026-12-17T13:45:09Z",
+   "headline": "Euro zone bond yields edge higher after ECB rate rise and inflation warning",
+   "detail": "Reuters reports euro zone government bond yields rose slightly on Thursday after the ECB raised rates as expected. The ECB warned that inflation could keep rising.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "a9e4ce7629cb44a4"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4umgtikfj2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4umgtikfj2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e2be1d94cf44",
+   "created_at": "2026-12-17T13:45:52Z"
+  },
+  {
+   "id": "03af3dbb8249",
+   "ts": "2026-12-17T13:43:25Z",
+   "headline": "UK 2027 Spending Review confirmed for the autumn instead of the summer",
+   "detail": "An economist following the 10-year plan reports that the 2027 Spending Review has been confirmed for the autumn and is expected to run alongside the Budget. It had previously been due in the summer.",
+   "category": "fiscal",
+   "importance": 2,
+   "source_event_ids": [
+    "2e3ddc67f81e3622"
+   ],
+   "sources": [
+    {
+     "author": "benzaranko.bsky.social",
+     "uri": "at://did:plc:kehpugaokgf2xoovbavfsnad/app.bsky.feed.post/3n4umdq5x3s23",
+     "url": "https://bsky.app/profile/benzaranko.bsky.social/post/3n4umdq5x3s23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e2be1d94cf44",
+   "created_at": "2026-12-17T13:45:52Z"
+  },
+  {
+   "id": "73e4a1012d6e",
+   "ts": "2026-12-17T13:30:55Z",
+   "headline": "Higher energy bills added 0.9 points to inflation for the poorest UK households from June to September, Resolution Foundation says",
+   "detail": "The Resolution Foundation says the effect on the richest households over the same period was 0.5 percentage points.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "5082b63650a3186b"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4ulnerx7z2a",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4ulnerx7z2a"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e8262c4fdc66",
+   "created_at": "2026-12-17T13:31:08Z"
+  },
+  {
+   "id": "4e3f773abbab",
+   "ts": "2026-12-17T13:26:13Z",
+   "headline": "ECB raises interest rates by a quarter point to 2.75%",
+   "detail": "The FT reports that this is the ECB's third rate rise this year. It comes despite a fall in energy prices.",
+   "category": "global_rates",
+   "importance": 3,
+   "source_event_ids": [
+    "818f53bbfdbc5780"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4ulexnuzc2t",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4ulexnuzc2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "e8262c4fdc66",
+   "created_at": "2026-12-17T13:31:08Z"
+  },
+  {
+   "id": "4274b996f737",
+   "ts": "2026-12-17T13:25:05Z",
+   "headline": "Taiwan's central bank raises its benchmark rate for the first time in three years to curb inflation",
+   "detail": "Reuters reports that Taiwan's central bank lifted its benchmark rate on Thursday to its highest in almost 20 years and also raised its growth outlook for the year, citing strong tech-driven exports. The report did not give the size of the rise.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "e91316f1bae72d50"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ulcwpcaz2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ulcwpcaz2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d40e392ac8ce",
+   "created_at": "2026-12-17T13:25:45Z"
+  },
+  {
+   "id": "d05f9d42f671",
+   "ts": "2026-12-17T12:50:14Z",
+   "headline": "Bessent says Nvidia's H200 is the most advanced AI chip the US will sell to China, but the limit will rise over time",
+   "detail": "US Treasury Secretary Scott Bessent said the US will not sell China AI chips more advanced than Nvidia's H200, though that ceiling will rise, Reuters reports. The remarks follow China's statement that the US had offered to export more semiconductors.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "bbfb291207623a3c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ujemth5z23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ujemth5z23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1f1604074dc0",
+   "created_at": "2026-12-17T12:50:51Z"
+  },
+  {
+   "id": "4084e631c24b",
+   "ts": "2026-12-17T12:34:57Z",
+   "headline": "PM Burnham's 10-year plan includes a pledge to increase council housebuilding, FT reports",
+   "detail": "The Financial Times reports that the Prime Minister's long-term agenda, set out on Thursday, includes promises to increase council housebuilding and to abolish the House of Lords. The report gives no figures.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "18645860c54c2187"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4uijc62jp2n",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4uijc62jp2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "77a6366f0507",
+   "created_at": "2026-12-17T12:35:56Z"
+  },
+  {
+   "id": "ab692e8a255b",
+   "ts": "2026-12-17T12:14:47Z",
+   "headline": "BoE MPC splits 5-4 in favour of holding Bank Rate at 4%; sterling falls to fresh lows",
+   "detail": "The Monetary Policy Committee voted five to four to keep Bank Rate at 4%, with the hold following a recent drop in oil prices, the FT reports. Sterling was reported at fresh lows after the decision.",
+   "category": "boe",
+   "importance": 3,
+   "source_event_ids": [
+    "f6d3607ebe01871c",
+    "09aecb60659f6e22"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4uhfa776o2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4uhfa776o2h"
+    },
+    {
+     "author": "chriswhittall.bsky.social",
+     "uri": "at://did:plc:mw33frnll5jjux3vvkfyyrdt/app.bsky.feed.post/3n4uhfmbjvk2f",
+     "url": "https://bsky.app/profile/chriswhittall.bsky.social/post/3n4uhfmbjvk2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "f0e034b799ba",
+   "created_at": "2026-12-17T12:15:51Z"
+  },
+  {
+   "id": "e3c398fce42f",
+   "ts": "2026-12-17T12:05:19Z",
+   "headline": "Bank of England holds Bank Rate at 4%",
+   "detail": "The Bank of England left interest rates unchanged at 4%, saying it is waiting for clearer evidence of how much inflationary pressure the UK economy faces, the FT reports. No vote split was reported in the initial report.",
+   "category": "boe",
+   "importance": 3,
+   "source_event_ids": [
+    "6882518b11e52af3"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4uguebjxk2q",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4uguebjxk2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "7153afe15759",
+   "created_at": "2026-12-17T12:05:45Z"
+  },
+  {
+   "id": "dc755aedc458",
+   "ts": "2026-12-17T12:00:11Z",
+   "headline": "China's commerce ministry hints it could open foreign subsidy investigations into EU companies",
+   "detail": "China's commerce ministry raised the possibility of foreign subsidy probes into EU firms at its regular press briefing on Thursday, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "1de8ad995f39b617"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4ugl4yd6y2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4ugl4yd6y2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "785aa6da7557",
+   "created_at": "2026-12-17T12:01:15Z"
+  },
+  {
+   "id": "05305a01d822",
+   "ts": "2026-12-17T10:51:14Z",
+   "headline": "Failing English water companies are to be moved into mutual ownership, Guardian reports, on BoE decision day",
+   "detail": "The Guardian's business live coverage reports that failing water companies in England will be taken under mutual ownership. The report comes on the day of the Bank of England's rate decision.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "352dd528e7d1a122"
+   ],
+   "sources": [
+    {
+     "author": "rjpartington.bsky.social",
+     "uri": "at://did:plc:7gxgy7wfvg4tdsspy32rcvvw/app.bsky.feed.post/3n4ucptzq3k2p",
+     "url": "https://bsky.app/profile/rjpartington.bsky.social/post/3n4ucptzq3k2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9f0e1b03578a",
+   "created_at": "2026-12-17T10:55:41Z"
+  },
+  {
+   "id": "5ce950fb2839",
+   "ts": "2026-12-17T10:26:01Z",
+   "headline": "China signals it will extend its trade war truce with the US, FT reports",
+   "detail": "The Financial Times reports that China has signalled the US-China trade truce will be extended. Before the G20 summit, President Trump had said the truce would run past its 10 January deadline.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "74047d3ffa6beaf5"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4ubcrbrrd2t",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4ubcrbrrd2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0ed2f5a493ff",
+   "created_at": "2026-12-17T10:31:07Z"
+  },
+  {
+   "id": "1455921d14ef",
+   "ts": "2026-12-17T09:50:07Z",
+   "headline": "UK government to cap long-distance anytime train fares at 60p a mile under PM Burnham's 10-year plan",
+   "detail": "On Thursday the government announced a price cap of 60 pence a mile on long-distance anytime rail tickets. The cap is part of Prime Minister Andy Burnham's 10-year plan, Reuters reports.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "20dfae1083f1c380"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4u7ckt2v42p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4u7ckt2v42p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "05ce09758149",
+   "created_at": "2026-12-17T09:50:54Z"
+  },
+  {
+   "id": "2740c18a3083",
+   "ts": "2026-12-17T09:30:47Z",
+   "headline": "UK food prices rose at a 4.8% annualised rate in November, up from a 1% average earlier in the year, Resolution Foundation says",
+   "detail": "The Resolution Foundation says Wednesday's data show seasonally adjusted food prices rising at an annualised 4.8% in November. This compares with an average of 1% over the first ten months of the year.",
+   "category": "data",
+   "importance": 1,
+   "source_event_ids": [
+    "1900eef778e6fb7e"
+   ],
+   "sources": [
+    {
+     "author": "resolutionfoundation.org",
+     "uri": "at://did:plc:v2gvr3pl2uwqxues3xqs7ycj/app.bsky.feed.post/3n4u67ynjmw26",
+     "url": "https://bsky.app/profile/resolutionfoundation.org/post/3n4u67ynjmw26"
+    }
+   ],
+   "model": "opus",
+   "run_id": "90dfe60d0927",
+   "created_at": "2026-12-17T09:31:05Z"
+  },
+  {
+   "id": "3f94a790435e",
+   "ts": "2026-12-17T09:27:27Z",
+   "headline": "PM Burnham begins setting out the government's 10-year plan for the UK",
+   "detail": "Reuters is carrying a live broadcast of Prime Minister Andy Burnham presenting the 10-year plan on Thursday morning. The Institute for Government will hold an online analysis event on the plan at 15:00.",
+   "category": "fiscal",
+   "importance": 2,
+   "source_event_ids": [
+    "eea5c59122fbbb5e",
+    "edcd4b39f6d9d822"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4u5zzqbos2h",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4u5zzqbos2h"
+    },
+    {
+     "author": "instituteforgovernment.org.uk",
+     "uri": "at://did:plc:d656x5rt365ylfpbzpwgpl4i/app.bsky.feed.post/3n4u67t6i7s2n",
+     "url": "https://bsky.app/profile/instituteforgovernment.org.uk/post/3n4u67t6i7s2n"
+    }
+   ],
+   "model": "opus",
+   "run_id": "90dfe60d0927",
+   "created_at": "2026-12-17T09:31:05Z"
+  },
+  {
+   "id": "924a0f524516",
+   "ts": "2026-12-17T09:25:05Z",
+   "headline": "IEA expects global coal demand to hit a record 8.9bn tonnes this year as the Middle East conflict limits oil and gas flows",
+   "detail": "In its annual coal outlook, the International Energy Agency puts global coal demand for this year at 8.9 billion tonnes, 0.3% above 2025. It says the Middle East conflict cut oil and gas flows and pushed prices higher, which led many countries to burn more coal for power.",
+   "category": "energy",
+   "importance": 1,
+   "source_event_ids": [
+    "8cc59e33dc66b172"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4u5vsir5v2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4u5vsir5v2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "0b759ba140ee",
+   "created_at": "2026-12-17T09:25:47Z"
+  },
+  {
+   "id": "c406147db0b6",
+   "ts": "2026-12-17T08:10:04Z",
+   "headline": "Japan weighs issuing about 40tn yen of new debt in fiscal year starting April, Reuters reports",
+   "detail": "Two people familiar with the government's thinking told Reuters on Thursday that Japan is considering about 40 trillion yen ($246.70 billion) of new debt issuance for the fiscal year beginning in April. The sources described the figure as broadly in line with market projections.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "928a6c0b5f220fbd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tzpnrptl2g",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tzpnrptl2g"
+    }
+   ],
+   "model": "opus",
+   "run_id": "97bb7e2269ff",
+   "created_at": "2026-12-17T08:11:01Z"
+  },
+  {
+   "id": "34b48a6fc3df",
+   "ts": "2026-12-17T08:05:04Z",
+   "headline": "Yen nears levels that prompted joint Japan-US intervention in July, with a BoJ rate rise expected on Friday",
+   "detail": "Reuters reports that Japan is under renewed pressure to support the yen as it approaches the levels that led to coordinated intervention with the US in July. The report adds that the rate rise the Bank of Japan is expected to make on Friday may do little to ease the pressure.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "e3d7414f67b18619"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tzgpkckt24",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tzgpkckt24"
+    }
+   ],
+   "model": "opus",
+   "run_id": "61323685a4fc",
+   "created_at": "2026-12-17T08:05:58Z"
+  },
+  {
+   "id": "dd8dffd0ff0f",
+   "ts": "2026-12-17T07:22:23Z",
+   "headline": "PM Burnham puts greater state control at the centre of the government's 10-year plan for the UK, FT reports",
+   "detail": "The Financial Times reports that the Prime Minister's 10-year plan, due out on Thursday, will put greater state control at its centre. Burnham says the measures will end years of drift.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "226321ee6d46a1dc"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4tx2flxy623",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4tx2flxy623"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9bdd61d6d0eb",
+   "created_at": "2026-12-17T07:25:44Z"
+  },
+  {
+   "id": "ef645ed5f014",
+   "ts": "2026-12-17T05:30:16Z",
+   "headline": "Oil rises 2% in early Thursday trade, adding to previous day's gains after new Middle East tanker attacks",
+   "detail": "Reuters reports oil prices rose 2% in early trade on Thursday, extending Wednesday's gains. New attacks on tankers in the Middle East have renewed concerns about supply disruption from a key producing region.",
+   "category": "energy",
+   "importance": 2,
+   "source_event_ids": [
+    "db8d758bf716a1b5"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tqrvphmy2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tqrvphmy2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5d19bb730887",
+   "created_at": "2026-12-17T06:05:43Z"
+  },
+  {
+   "id": "3a38e0d61b41",
+   "ts": "2026-12-17T05:26:46Z",
+   "headline": "US and UK banks gain a $2.2tn boost from looser capital rules, FT reports",
+   "detail": "The Financial Times reports that US and UK banks have gained a $2.2tn boost from weaker capital rules. It links this to the Trump administration's deregulation drive, which follows years of lobbying against post-financial crisis reforms.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "5d08e063a707041f"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4tqlnynj32c",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4tqlnynj32c"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5d19bb730887",
+   "created_at": "2026-12-17T06:05:43Z"
+  },
+  {
+   "id": "6ac0ebb96671",
+   "ts": "2026-12-17T02:20:09Z",
+   "headline": "EU leaders appoint Pablo Hernandez de Cos as the next ECB president",
+   "detail": "Reuters reports that EU leaders named the Spanish central banker as the next head of the European Central Bank on Wednesday. Reuters describes the choice as pointing to policy continuity.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "3e95725c9a62e722"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tg5xobrc2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tg5xobrc2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b537e58eb108",
+   "created_at": "2026-12-17T06:01:16Z"
+  },
+  {
+   "id": "80d9f847289f",
+   "ts": "2026-12-17T01:00:35Z",
+   "headline": "Trump gives no sign of progress on extending the US-China trade truce before it expires on 10 January",
+   "detail": "In an interview with Reuters on Wednesday, the US President said he would be open to safeguards on AI models if President Xi agreed to do the same. He did not say whether the two sides were any closer to extending the truce.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "97c65556e4040556"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tbpo7lja2l",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tbpo7lja2l"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b537e58eb108",
+   "created_at": "2026-12-17T06:01:16Z"
+  },
+  {
+   "id": "882699300cc3",
+   "ts": "2026-12-17T00:50:11Z",
+   "headline": "Canada's Carney says trade talks with the US will continue in coming days, with no agreement yet",
+   "detail": "The Canadian Prime Minister said on Wednesday that Canadian and US officials have held talks on a possible trade deal and will meet again in the coming days, Reuters reports.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "09b97286506cb26e"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4tb53oukh2p",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4tb53oukh2p"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b537e58eb108",
+   "created_at": "2026-12-17T06:01:16Z"
+  },
+  {
+   "id": "c1dbc441b7f2",
+   "ts": "2026-12-16T23:12:26Z",
+   "headline": "Welfare reform to be central to PM Burnham's 10-year plan for Britain, FT reports",
+   "detail": "The Financial Times reports that the plan is also expected to include greater public control over privatised utilities, re-industrialisation and social housing.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "4e5f7c54c9d17a0b"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4t3obom3o23",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4t3obom3o23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b537e58eb108",
+   "created_at": "2026-12-17T06:01:16Z"
+  },
+  {
+   "id": "bfdd3ffbbeb9",
+   "ts": "2026-12-16T22:50:12Z",
+   "headline": "Ireland proposes removing Japan and South Korea from countries eligible under planned EU 'Made in Europe' rules ahead of a vote",
+   "detail": "Reuters reports that EU countries are to vote on the proposal, which Ireland put forward on Wednesday. It would also give carmakers more flexibility on combustion engines.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "4df6dff9301c11f6"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4t2gk5dzb23",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4t2gk5dzb23"
+    }
+   ],
+   "model": "opus",
+   "run_id": "b5bd1f4ea5e7",
+   "created_at": "2026-12-16T22:50:50Z"
+  },
+  {
+   "id": "ac81b754a090",
+   "ts": "2026-12-16T22:25:05Z",
+   "headline": "Iran's Revolutionary Guards say four oil tankers are burning in the Strait of Hormuz and declare a new phase in managing the waterway",
+   "detail": "The Revolutionary Guards Navy said in a statement on Wednesday that four oil tankers were on fire in the Strait of Hormuz and announced what it called a new phase of management of the strait, Reuters reports. No market reaction was reported.",
+   "category": "geopolitics",
+   "importance": 2,
+   "source_event_ids": [
+    "ca81c565e758e7bd"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4syzmqrqz2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4syzmqrqz2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "d0785731c44b",
+   "created_at": "2026-12-16T22:25:41Z"
+  },
+  {
+   "id": "ae622c82e47c",
+   "ts": "2026-12-16T19:00:00Z",
+   "headline": "Burnham's 10-year plan, due Thursday, will be built around investing now to save later under tight fiscal rules, City AM reports",
+   "detail": "City AM reports that the Prime Minister's 10-year plan will focus on spending that saves money later, with AI adoption and local government reform as its foundations, as he seeks to refocus government budgets within tight fiscal rules. The plan is due to be published on Thursday.",
+   "category": "fiscal",
+   "importance": 1,
+   "source_event_ids": [
+    "b806ef453d1eec97"
+   ],
+   "sources": [
+    {
+     "author": "cityam.com.web.brid.gy",
+     "uri": "at://did:plc:nnaxwirbqywidimahadp42bj/app.bsky.feed.post/3n4swstlzumd2",
+     "url": "https://bsky.app/profile/cityam.com.web.brid.gy/post/3n4swstlzumd2"
+    }
+   ],
+   "model": "opus",
+   "run_id": "3711d708b570",
+   "created_at": "2026-12-16T21:50:52Z"
+  },
+  {
+   "id": "62a58c511df7",
+   "ts": "2026-12-16T19:35:03Z",
+   "headline": "Fed's Bowman says incoming data will guide her view on rates at coming meetings, with returning inflation to 2% the priority",
+   "detail": "Federal Reserve Vice Chair for Supervision Michelle Bowman said on Wednesday she is watching inflation data closely for signals on the next policy move, Reuters reports. She said bringing inflation back to the 2% target remains the overriding goal.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "c99c37830dcebf42"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4spjlt6c22q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4spjlt6c22q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ab4883a1f0a8",
+   "created_at": "2026-12-16T19:35:44Z"
+  },
+  {
+   "id": "8af0a142dcaf",
+   "ts": "2026-12-16T19:25:06Z",
+   "headline": "Lowest-rated US high-yield bonds show signs of distress, adding to wider credit concerns, Reuters reports",
+   "detail": "Reuters reports that spreads on some of the lowest-rated US junk bonds have reached levels usually seen during recessions.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "6c628c430bec93e7"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4soxsf6qh2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4soxsf6qh2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "280f3a8a57e8",
+   "created_at": "2026-12-16T19:25:43Z"
+  },
+  {
+   "id": "759501a020c3",
+   "ts": "2026-12-16T17:45:19Z",
+   "headline": "US retail sales flat in November as cheaper petrol cuts service station receipts, while other spending stays strong",
+   "detail": "Reuters reports that US retail sales were unchanged in November. Lower petrol prices reduced service station sales, while spending in other categories was strong.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "3234b5e2e9f0e110"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4sjfelme22o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4sjfelme22o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "aba825245c99",
+   "created_at": "2026-12-16T17:46:00Z"
+  },
+  {
+   "id": "535200454319",
+   "ts": "2026-12-16T17:30:34Z",
+   "headline": "Drones hit two oil tankers near Iraq's Basra port, setting one on fire, and target a third further offshore",
+   "detail": "Security and port officials told Reuters on Wednesday that drones struck two tankers near Basra, setting one ablaze, and both crews were evacuated. Sources said a third vessel was targeted further offshore.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "0c99e778a3324c25"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4siky3hts2s",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4siky3hts2s"
+    }
+   ],
+   "model": "opus",
+   "run_id": "5c9daab32fff",
+   "created_at": "2026-12-16T17:31:07Z"
+  },
+  {
+   "id": "414d36beba81",
+   "ts": "2026-12-16T16:58:26Z",
+   "headline": "Dollar gains another 0.8% against peers as markets question whether this week's expected BoE and ECB hikes could be the last",
+   "detail": "An FT markets journalist reports the dollar up a further 0.8% against peers. He links the move to UK inflation data and weaker UK and European PMIs, which have prompted questions over whether the rate rises expected from the BoE and ECB tomorrow could be the final ones.",
+   "category": "global_rates",
+   "importance": 2,
+   "source_event_ids": [
+    "00208638dda99a91"
+   ],
+   "sources": [
+    {
+     "author": "iankmsmith.ft.com",
+     "uri": "at://did:plc:xbzge44ocelaiqhwia6sns3l/app.bsky.feed.post/3n4sgrjyp7k2t",
+     "url": "https://bsky.app/profile/iankmsmith.ft.com/post/3n4sgrjyp7k2t"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1c0210cbb0f5",
+   "created_at": "2026-12-16T17:01:50Z"
+  },
+  {
+   "id": "4dc18a6fa7f8",
+   "ts": "2026-12-16T16:48:26Z",
+   "headline": "Fed vice-chair for supervision Bowman warns the AI boom poses a risk to financial stability",
+   "detail": "Michelle Bowman, the Federal Reserve's vice-chair for supervision, said equities could fall sharply if returns on technology investment disappoint, the FT reports.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "a8ca14e4bf065303"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4sg7nfzzz2d",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4sg7nfzzz2d"
+    }
+   ],
+   "model": "opus",
+   "run_id": "12b86c573444",
+   "created_at": "2026-12-16T16:50:54Z"
+  },
+  {
+   "id": "2ff851c700e4",
+   "ts": "2026-12-16T16:10:15Z",
+   "headline": "Sterling has lost 5% against the dollar since early last month as the dollar strengthens broadly, Reuters analysis shows",
+   "detail": "A Reuters market analysis says sterling has fallen 5% against the dollar since early last month amid broad dollar strength. It comes ahead of the Bank of England's interest rate decision on Thursday.",
+   "category": "boe",
+   "importance": 1,
+   "source_event_ids": [
+    "47985e2a4f9de87a"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4se3emkzr2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4se3emkzr2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "9703dcb06d3d",
+   "created_at": "2026-12-16T16:10:52Z"
+  },
+  {
+   "id": "657911d911ee",
+   "ts": "2026-12-16T15:45:15Z",
+   "headline": "Dutch PM Jetten tells Trump the proposed MATCH Act limiting US exports to China is a very bad bill",
+   "detail": "Dutch broadcaster NOS reports, via Reuters, that Prime Minister Rob Jetten criticised the proposed US restrictions on exports to China in a conversation with President Trump. The restrictions would hurt Dutch chip-equipment maker ASML.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "9a7c91624697b56c"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4sconukut2f",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4sconukut2f"
+    }
+   ],
+   "model": "opus",
+   "run_id": "540c53b6a935",
+   "created_at": "2026-12-16T15:46:02Z"
+  },
+  {
+   "id": "e377809d6830",
+   "ts": "2026-12-16T15:16:57Z",
+   "headline": "India and the EU sign a free trade agreement in Brussels",
+   "detail": "Reuters is carrying live coverage of the signing of the India-EU free trade deal in Brussels on 16 December.",
+   "category": "geopolitics",
+   "importance": 1,
+   "source_event_ids": [
+    "2fcd45a02743053f"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4sb42b55c2w",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4sb42b55c2w"
+    }
+   ],
+   "model": "opus",
+   "run_id": "389e6a7c3bee",
+   "created_at": "2026-12-16T15:20:55Z"
+  },
+  {
+   "id": "e2e57eb273b1",
+   "ts": "2026-12-16T14:15:13Z",
+   "headline": "UK private-sector growth unexpectedly slows to a crawl in December, flash PMI shows",
+   "detail": "Reuters reports that the December PMI survey showed British private-sector growth slowing unexpectedly to a crawl. The data comes a day before the Bank of England's rate decision, at which Reuters says a second consecutive rise is expected.",
+   "category": "data",
+   "importance": 3,
+   "source_event_ids": [
+    "e1a1beb898af3f18"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4s5no57om2q",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4s5no57om2q"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ed42c45abc47",
+   "created_at": "2026-12-16T14:15:56Z"
+  },
+  {
+   "id": "d713fd05acd3",
+   "ts": "2026-12-16T13:50:28Z",
+   "headline": "US front-end curve inverts as markets price 39bp of Fed hikes to March 2027 but only 37bp to end-2027",
+   "detail": "An economist's analysis shows markets pricing 39bp of Fed rate rises through March 2027 and 37bp through the end of 2027, which implies cuts later in the year. The analysis links the pricing to hawkish Fed rhetoric.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "1714c0086eeaa003"
+   ],
+   "sources": [
+    {
+     "author": "robin-j-brooks.bsky.social",
+     "uri": "at://did:plc:ud2qlpa2iyw2yamklvfl246q/app.bsky.feed.post/3n4s4bfusns2z",
+     "url": "https://bsky.app/profile/robin-j-brooks.bsky.social/post/3n4s4bfusns2z"
+    }
+   ],
+   "model": "opus",
+   "run_id": "1b732d584b0e",
+   "created_at": "2026-12-16T13:51:00Z"
+  },
+  {
+   "id": "c23404501547",
+   "ts": "2026-12-16T13:25:09Z",
+   "headline": "Bank of Korea governor warns moving the central bank out of Seoul would damage its independence and credibility",
+   "detail": "Bank of Korea Governor Shin Hyun Song made the remarks on Wednesday, Reuters reports. They follow reports that the bank may be moved to a new administrative capital.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "5fd8f86a4256a913"
+   ],
+   "sources": [
+    {
+     "author": "reuters.com",
+     "uri": "at://did:plc:jbvnehrrdqoulco4rf5gxg5r/app.bsky.feed.post/3n4s2u5wutg2o",
+     "url": "https://bsky.app/profile/reuters.com/post/3n4s2u5wutg2o"
+    }
+   ],
+   "model": "opus",
+   "run_id": "29022187e79d",
+   "created_at": "2026-12-16T13:25:45Z"
+  },
+  {
+   "id": "5ca37fff850d",
+   "ts": "2026-12-16T12:56:37Z",
+   "headline": "US finance chiefs expect to raise prices sharply again in 2027 despite Fed rate rises, FT reports",
+   "detail": "The Financial Times reports that US corporate finance chiefs expect strong inflation pressures to continue into 2027 even with the Federal Reserve raising rates. The report gives no figures.",
+   "category": "global_rates",
+   "importance": 1,
+   "source_event_ids": [
+    "dd4c354c7e6c2a98"
+   ],
+   "sources": [
+    {
+     "author": "financialtimes.com",
+     "uri": "at://did:plc:5u54z2qgkq43dh2nzwzdbbhb/app.bsky.feed.post/3n4rzb4otvb2h",
+     "url": "https://bsky.app/profile/financialtimes.com/post/3n4rzb4otvb2h"
+    }
+   ],
+   "model": "opus",
+   "run_id": "ba06c56bea12",
+   "created_at": "2026-12-16T13:01:25Z"
+  }
+ ]
+}
